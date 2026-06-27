@@ -1,81 +1,81 @@
-# Ambient & Continuous Patterns
+# 环境/连续动画模式
 
-Ambient amplitude: 10-20% of primary motion. Never compete for attention.
+环境动画幅度：主运动幅度的 10-20%。绝不争夺注意力。
 
-## Breathing / Pulse
+## 呼吸/脉动
 
-- Scale oscillation 0.98-1.02, sine ease-in-out, 2000-4000ms/cycle
-- Alt: opacity oscillation 0.7-1.0
+- 缩放振荡 0.98-1.02，正弦 ease-in-out，每周期 2000-4000ms
+- 替代方案：透明度振荡 0.7-1.0
 
-| Context | Scale Range | Duration | Opacity Range |
+| 场景 | 缩放范围 | 持续时间 | 透明度范围 |
 |---------|-----------|----------|--------------|
-| Active indicator | 0.95-1.05 | 2000ms | 0.6-1.0 |
-| Waiting/idle | 0.98-1.02 | 3000ms | 0.8-1.0 |
-| Background element | 0.99-1.01 | 4000ms | 0.9-1.0 |
-| CTA attention | 0.97-1.03 | 2500ms | 0.7-1.0 |
+| 活动指示器 | 0.95-1.05 | 2000ms | 0.6-1.0 |
+| 等待/空闲 | 0.98-1.02 | 3000ms | 0.8-1.0 |
+| 背景元素 | 0.99-1.01 | 4000ms | 0.9-1.0 |
+| CTA 吸引注意 | 0.97-1.03 | 2500ms | 0.7-1.0 |
 
-Pulsing >±5% scale becomes attention-demanding.
+缩放脉动超过 ±5% 会变得吸引注意力。
 
-## Floating / Hovering
+## 浮动/悬停
 
-- Y position ±5-15px, sine ease-in-out, 3000-5000ms/cycle
-- Optional: slight rotation ±2-3°, offset 30% of position cycle
+- Y 轴位置 ±5-15px，正弦 ease-in-out，每周期 3000-5000ms
+- 可选：轻微旋转 ±2-3°，偏移位置周期的 30%
 
-**Layered floating** (multiple elements — different durations prevent sync):
-- Element 1: 4000ms, ±10px
-- Element 2: 5500ms, ±8px (offset 30%)
-- Element 3: 3500ms, ±12px (offset 60%)
+**分层浮动**（多个元素——不同持续时间防止同步）：
+- 元素 1：4000ms，±10px
+- 元素 2：5500ms，±8px（偏移 30%）
+- 元素 3：3500ms，±12px（偏移 60%）
 
-## Gradient Shift
+## 渐变偏移
 
-- Background-position or gradient angle shift
-- Duration: 8000-20000ms/cycle; range: ±10-20% position or ±15° angle
-- Easing: linear or sine; should be imperceptible at a glance
+- 背景位置或渐变角度偏移
+- 持续时间：每周期 8000-20000ms；范围：±10-20% 位置或 ±15° 角度
+- 缓动：线性或正弦；应当一眼看去难以察觉
 
-## Parallax
+## 视差
 
-| Layer | Speed Ratio | Content |
+| 层级 | 速度比 | 内容 |
 |-------|------------|---------|
-| Foreground | 1.0x | Interactive, text |
-| Midground | 0.5x | Decorative, cards |
-| Background | 0.2x | Patterns, scenery |
-| Deep background | 0.1x | Texture, atmospheric |
+| 前景 | 1.0x | 交互元素，文本 |
+| 中景 | 0.5x | 装饰元素，卡片 |
+| 背景 | 0.2x | 图案，风景 |
+| 深层背景 | 0.1x | 纹理，大气效果 |
 
-**Scroll-driven**: total displacement <100px; avoid on mobile; never parallax text
-**Mouse-driven**: foreground 10-20px max, background 5-10px opposite direction, 100-200ms interpolation
+**滚动驱动**：总位移 <100px；移动端避免使用；绝不对文本使用视差
+**鼠标驱动**：前景最大 10-20px，背景反方向 5-10px，插值 100-200ms
 
-## Continuous Rotation
+## 连续旋转
 
-- Spinners: linear easing, 1000-2000ms/revolution
+- 加载指示器：线性缓动，每转 1000-2000ms
 
-| Variant | Speed | Use Case |
+| 变体 | 速度 | 使用场景 |
 |---------|-------|----------|
-| Slow spin | 10-30s/rev | Background decoration |
-| Gear-like | 3-5s/rev | Technical/mechanical |
-| Orbital | 5-15s/rev | Space/science theme |
-| Wobble | 2-4s/cycle, sine | Playful idle |
+| 慢速旋转 | 10-30s/转 | 背景装饰 |
+| 齿轮式 | 3-5s/转 | 技术/机械风格 |
+| 轨道式 | 5-15s/转 | 太空/科学主题 |
+| 摇摆 | 2-4s/周期，正弦 | 活泼空闲状态 |
 
-## Shimmer / Gleam
+## 闪烁/光泽
 
-- Gradient sweep left-to-right, 1500-2500ms/sweep
-- Pause 2000-5000ms between sweeps
-- Opacity gradient: 0%→30%→0%
-- Use for: skeleton loading, premium accents, "new" badges
+- 渐变从左到右扫过，每次扫过 1500-2500ms
+- 扫过之间暂停 2000-5000ms
+- 透明度渐变：0%→30%→0%
+- 用于：骨架屏加载、高级点缀、"新"徽章
 
-## Particle Ambient
+## 粒子环境效果
 
-### Snow/Falling: 10-20 elements, 20-60px/s down, ±10-20px drift, 3-8px, 30-70% opacity
-### Dust/Motes: 5-10 elements, 10-30px/s mixed, 2-5px, 20-50% opacity
-### Sparkle/Stars: 8-15 elements, opacity pulse 0→100%→0, 500-1500ms/sparkle, random stagger
+### 雪花/飘落：10-20 个元素，每秒 20-60px 向下，±10-20px 漂移，3-8px，30-70% 透明度
+### 尘埃/微粒：5-10 个元素，每秒 10-30px 混合方向，2-5px，20-50% 透明度
+### 闪光/星星：8-15 个元素，透明度脉动 0→100%→0，每次闪光 500-1500ms，随机错开
 
-**Performance**: <20 ambient elements, transform+opacity only, larger/fewer over small/numerous
+**性能**：<20 个环境元素，仅使用 transform+opacity，宁可大/少也不要小/多
 
-## Combining Ambient Layers
+## 组合环境层级
 
-| Layer | Type | Example |
+| 层级 | 类型 | 示例 |
 |-------|------|---------|
-| Background | Gradient shift or parallax | Slow color temperature change |
-| Midground | Floating or particles | Gentle floating elements |
-| Foreground | Breathing or shimmer | Subtle pulse on content |
+| 背景 | 渐变偏移或视差 | 缓慢的色温变化 |
+| 中景 | 浮动或粒子 | 轻柔的浮动元素 |
+| 前景 | 呼吸或闪烁 | 内容上的微妙脉动 |
 
-Total ambient: max 20% of primary motion's visual energy.
+总环境效果：最多占主运动视觉能量的 20%。

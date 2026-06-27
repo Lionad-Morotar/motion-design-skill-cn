@@ -1,62 +1,62 @@
-# Narrative Structure
+# 叙事结构
 
-## Four-Act Structure
+## 四幕结构
 
-### Act 1: Anticipation (10-20%)
-- Wind-up: small motion opposite to main direction
-- Gathering: elements pull together before dispersing
-- Dimming: context fades for focus; Tension: hold compressed ~50ms
-- Skip for <150ms interactions and hover states
+### 第一幕：蓄势（Anticipation）(10-20%)
+- 蓄力：与主方向相反的小幅运动
+- 聚拢：元素在散开前先聚拢
+- 渐暗：背景淡化以聚焦；张力：保持压缩约50毫秒
+- 对于150毫秒以下的交互和悬停状态可跳过
 
-### Act 2: Action (30-50%)
-Peak energy. The primary communicative motion.
-- Fast+direct (sharp easing) → alerts
-- Smooth+flowing (gentle easing, curves) → transitions
-- Explosive+expanding (expo, radial) → celebrations
-- Controlled+precise (linear-ish) → data charts
+### 第二幕：动作（Action）(30-50%)
+能量峰值。主要的传达性运动。
+- 快速+直接（锐利的缓动）→ 提示/警告
+- 平滑+流畅（柔和的缓动，曲线）→ 过渡
+- 爆发+扩张（指数，径向）→ 庆祝
+- 受控+精确（近似线性）→ 数据图表
 
-### Act 3: Reaction (10-20%)
-- Shadows adjust: 50-100ms after primary
-- Siblings shift: 50-150ms after primary
-- Environment ripples: 100-200ms after primary
-- Counter-motion: simultaneous with action
-- Skip for simple toggles/checkboxes
+### 第三幕：反应（Reaction）(10-20%)
+- 阴影调整：在主运动之后50-100毫秒
+- 相邻元素移动：在主运动之后50-150毫秒
+- 环境涟漪：在主运动之后100-200毫秒
+- 反向运动：与动作同时发生
+- 对于简单的切换/复选框可跳过
 
-### Act 4: Resolution (20-30%)
-- Overshoot settle (spring/back-easing); opacity reaches final (ease-out)
-- 100-200ms breathing room before next motion
-- Even 50ms of settling transforms the feel
+### 第四幕：收尾（Resolution）(20-30%)
+- 过冲稳定（弹簧/回弹缓动）；透明度达到最终值（ease-out）
+- 在下一次运动前留出100-200毫秒的呼吸空间
+- 即使50毫秒的稳定时间也能改变整体感受
 
-## Scaling to Duration
+## 时长缩放
 
-| Total | Anticipation | Action | Reaction | Resolution |
-|-------|-------------|--------|----------|------------|
-| 100-200ms | skip | 60-70% | skip | 30-40% |
-| 200-400ms | 10-15% | 40-50% | 10-15% | 25-30% |
-| 400-800ms | 15-20% | 30-40% | 15-20% | 20-25% |
-| 800ms+ | 20% | 30-35% | 15-20% | 25-30% |
+| 总时长 | 蓄势 | 动作 | 反应 | 收尾 |
+|-------|------|------|------|------|
+| 100-200毫秒 | 跳过 | 60-70% | 跳过 | 30-40% |
+| 200-400毫秒 | 10-15% | 40-50% | 10-15% | 25-30% |
+| 400-800毫秒 | 15-20% | 30-40% | 15-20% | 20-25% |
+| 800毫秒以上 | 20% | 30-35% | 15-20% | 25-30% |
 
-## Multi-Beat Narratives
+## 多节拍叙事
 
-Transitions: overlap (fluid) | sequential (clear) | simultaneous (parallel)
+过渡：重叠（流畅）| 顺序（清晰）| 同时（并行）
 
-Progressions:
-- **Build-Up**: low → rising → peak → settling
-- **Cycle**: depart → peak → return → repeat
-- **Impact**: sudden action → ripple → slow settle
+节奏：
+- **渐进**：低 → 上升 → 峰值 → 稳定
+- **循环**：离开 → 峰值 → 返回 → 重复
+- **冲击**：突然动作 → 涟漪 → 缓慢稳定
 
-## By Personality
+## 按个性风格
 
-| Personality | Anticipation | Action | Resolution |
-|------------|-------------|--------|------------|
-| Playful | Exaggerated wind-up | Bouncy, overshoot | Wobble settle |
-| Premium | Subtle tension | Smooth, controlled | Elegant ease |
-| Corporate | Minimal/none | Direct, efficient | Clean stop |
-| Energetic | Quick gather | Explosive | Fast snap |
+| 个性风格 | 蓄势 | 动作 | 收尾 |
+|----------|------|------|------|
+| 活泼 | 夸张的蓄力 | 弹性，过冲 | 摇摆稳定 |
+| 高端 | 微妙的张力 | 平滑，受控 | 优雅缓动 |
+| 商务 | 极少/无 | 直接，高效 | 干净停止 |
+| 活力 | 快速聚拢 | 爆发性 | 快速定格 |
 
-## Common Patterns
+## 常见模式
 
-- **Reveal**: tension (dim, scale 95%) → emerge (100%, full opacity) → surroundings adjust → settled
-- **Departure**: gather (scale 98%) → exit → close gap → layout settles
-- **Transformation**: destabilize (vibration) → morph → secondary appears → new state breathing
-- **Celebration**: compress (50-100ms) → burst (scale, particles) → settle → calm with positive state
+- **揭示**：张力（渐暗，缩放95%）→ 浮现（100%，完全不透明）→ 周围调整 → 稳定
+- **离开**：聚拢（缩放98%）→ 退出 → 闭合间隙 → 布局稳定
+- **变换**：失稳（振动）→ 变形 → 次要元素出现 → 新状态呼吸
+- **庆祝**：压缩（50-100毫秒）→ 爆发（缩放，粒子）→ 稳定 → 以积极状态平静

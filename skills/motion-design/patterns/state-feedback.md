@@ -1,96 +1,96 @@
-# State & Feedback Patterns
+# 状态与反馈模式
 
-## Button Press
+## 按钮按下
 
-### Playful
-- Press: scale 0.95 (60ms, ease-out); Release: overshoot 1.05 (80ms); Settle: 1.0 (120ms, spring)
-- Secondary: shadow shrinks/grows; color darkens/brightens. Total ~260ms
+### 活泼风格
+- 按下：缩放 0.95（60ms，ease-out）；释放：过冲 1.05（80ms）；稳定：1.0（120ms，spring）
+- 次要：阴影收缩/展开；颜色变暗/变亮。总时长约 260ms
 
-### Premium
-- Press: scale 0.98 (80ms); Release: 1.0 (150ms, no overshoot)
-- Opacity dims to 90% on press. Total ~230ms
+### 高端风格
+- 按下：缩放 0.98（80ms）；释放：1.0（150ms，无过冲）
+- 按下时透明度降至 90%。总时长约 230ms
 
-### Corporate
-- Press: scale 0.97 (60ms); Release: 1.0 (100ms); overshoot 0-2%
-- Background darkens 10%. Total ~160ms
+### 商务风格
+- 按下：缩放 0.97（60ms）；释放：1.0（100ms）；过冲 0-2%
+- 背景变暗 10%。总时长约 160ms
 
-## Hover States
+## 悬停状态
 
-| Element | Effect | Duration |
+| 元素 | 效果 | 时长 |
 |---------|--------|----------|
-| Button | Scale 1.02-1.05 | <100ms |
-| Card | Scale 1.01-1.02 + shadow lift | <100ms |
-| Link | Color change + underline | <100ms |
-| Icon | Scale 1.1 + rotation 2-5° | <100ms |
-| Image | Scale 1.03 (overflow hidden) | 150ms |
+| 按钮 | 缩放 1.02-1.05 | <100ms |
+| 卡片 | 缩放 1.01-1.02 + 阴影抬升 | <100ms |
+| 链接 | 颜色变化 + 下划线 | <100ms |
+| 图标 | 缩放 1.1 + 旋转 2-5° | <100ms |
+| 图片 | 缩放 1.03（overflow hidden） | 150ms |
 
-Hover enter <100ms; hover exit 150-200ms (slower = polished).
+悬停进入 <100ms；悬停退出 150-200ms（更慢 = 更精致）。
 
-## Toggle / Switch
-- Thumb slides (120-180ms, ease-in-out); track color transitions simultaneously
-- Slight squash in movement direction
-- Playful: bounce at destination; Premium: smooth, no overshoot
+## 切换 / 开关
+- 滑块滑动（120-180ms，ease-in-out）；轨道颜色同时过渡
+- 运动方向轻微压扁
+- 活泼风格：到达时弹跳；高端风格：平滑，无过冲
 
-## Success State
+## 成功状态
 
-### Checkmark Success
-1. Container: scale 0.9→1.0 (200ms, ease-out-back, 5-10% overshoot)
-2. Checkmark: stroke draw (150ms, ease-out, 100ms delay)
-3. Color: to green (200ms); ambient glow/particles (300ms)
-4. Total: 400-500ms
+### 对勾成功
+1. 容器：缩放 0.9→1.0（200ms，ease-out-back，5-10% 过冲）
+2. 对勾：描边绘制（150ms，ease-out，100ms 延迟）
+3. 颜色：变为绿色（200ms）；环境光晕/粒子（300ms）
+4. 总时长：400-500ms
 
-### Confirmation Badge
-1. Badge scales from 0 (200ms, ease-out-back)
-2. Text fades in (150ms, 50ms delay)
-3. Background pulse (300ms, sine)
+### 确认徽章
+1. 徽章从 0 缩放（200ms，ease-out-back）
+2. 文字淡入（150ms，50ms 延迟）
+3. 背景脉冲（300ms，sine）
 
-### Payment Success
-1. Spinner → checkmark crossfade (200ms)
-2. Checkmark draws (200ms); container → success color (200ms)
-3. Text fades in (200ms, 100ms delay); optional confetti (300-500ms)
+### 支付成功
+1. 加载器 → 对勾 交叉淡入（200ms）
+2. 对勾绘制（200ms）；容器 → 成功颜色（200ms）
+3. 文字淡入（200ms，100ms 延迟）；可选彩纸（300-500ms）
 
-## Error State
+## 错误状态
 
-### Error Shake
-- Horizontal oscillation ±10-15px, 2-3 cycles decreasing amplitude
-- ease-in-out, 300-400ms total; red tint; no overshoot; settles at origin
+### 错误抖动
+- 水平振荡 ±10-15px，2-3 个振幅递减的循环
+- ease-in-out，总时长 300-400ms；红色色调；无过冲；在原点稳定
 
-### Inline Validation
-1. Error text slides down + fades in (200ms)
-2. Border → red (150ms); icon scales in (150ms, 50ms delay)
-3. Optional single shake (200ms)
+### 内联验证
+1. 错误文字向下滑入 + 淡入（200ms）
+2. 边框 → 红色（150ms）；图标缩放进入（150ms，50ms 延迟）
+3. 可选单次抖动（200ms）
 
-### Form Submission Error
-1. Button returns to normal (200ms)
-2. Error message slides in (250ms)
-3. Affected fields highlight red (150ms, staggered 30ms)
-4. Smooth scroll to first error (300ms, ease-in-out)
+### 表单提交错误
+1. 按钮恢复正常（200ms）
+2. 错误消息滑入（250ms）
+3. 受影响字段高亮红色（150ms，错开 30ms）
+4. 平滑滚动到第一个错误（300ms，ease-in-out）
 
-## Loading States
+## 加载状态
 
-### Spinner
-- Continuous 360°, linear, 1000-1500ms/rev; optional breathing pulse (2-3s)
+### 加载器
+- 持续 360°，线性，每圈 1000-1500ms；可选呼吸脉冲（2-3s）
 
-### Skeleton
-- Gradient sweep L→R, 1500-2000ms; base 10-20% opacity, peak 30-40%
+### 骨架屏
+- 渐变从左到右扫过，1500-2000ms；基础透明度 10-20%，峰值 30-40%
 
-### Progress Bar
-- Width/transform, ease-in-out; optional color milestones + shimmer
+### 进度条
+- 宽度/变换，ease-in-out；可选颜色里程碑 + 闪光
 
-### Indeterminate
-- Oscillating position/width, 1500-2500ms, ease-in-out; continuous, never frantic
+### 不确定状态
+- 位置/宽度振荡，1500-2500ms，ease-in-out；持续，从不急促
 
-## Warning State
-1. Yellow/amber border (150ms)
-2. Warning icon scales in (150ms, subtle overshoot)
-3. Optional icon pulse (2-3s, sine); text fades in (200ms, 50ms delay)
+## 警告状态
+1. 黄色/琥珀色边框（150ms）
+2. 警告图标缩放进入（150ms，轻微过冲）
+3. 可选图标脉冲（2-3s，sine）；文字淡入（200ms，50ms 延迟）
 
-## Disabled / Enabled
+## 禁用 / 启用
 
-- **Disabling**: opacity to 50-60% (200ms); optional scale to 98%
-- **Enabling**: opacity to 100% (200ms); optional scale pulse 98%→100%
+- **禁用**：透明度至 50-60%（200ms）；可选缩放至 98%
+- **启用**：透明度至 100%（200ms）；可选缩放脉冲 98%→100%
 
-## Focus States
-- Focus ring: scale 95%→100% + opacity (150ms)
-- Card focus: scale 1.01, shadow increase (150ms)
-- Tab nav focus: <100ms; must work with reduced-motion
+## 聚焦状态
+- 聚焦环：缩放 95%→100% + 透明度（150ms）
+- 卡片聚焦：缩放 1.01，阴影增加（150ms）
+- 标签导航聚焦：<100ms；必须与减少动画模式兼容

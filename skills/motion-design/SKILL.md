@@ -1,11 +1,10 @@
 ---
 name: motion-design
 description: >
-  Applies motion design principles to create emotionally-driven, technically sound animations and transitions.
-  Provides timing, easing, choreography, and Disney animation principles adapted for UI.
-  Use when creating animations, transitions, micro-interactions, loading states, page transitions,
-  scroll-triggered effects, or any motion work. Works with CSS, Framer Motion, GSAP, Lottie, Spring,
-  or any animation system.
+  应用运动设计原则，创建情感驱动、技术扎实的动画与过渡效果。
+  提供针对 UI 适配的时间、缓动、编排和迪士尼动画原则。
+  在创建动画、过渡、微交互、加载状态、页面转场、滚动触发效果或任何动效工作时使用。
+  兼容 CSS、Framer Motion、GSAP、Lottie、Spring 或任何动画系统。
 license: MIT
 metadata:
   author: LottieFiles
@@ -14,302 +13,302 @@ metadata:
 
 # Motion Design Skill
 
-## When to Apply
+## 何时使用
 
-Use this skill when:
-- Creating UI animations (buttons, cards, modals, page transitions)
-- Designing micro-interactions and feedback animations
-- Building loading, success, or error states
-- Animating illustrations or decorative elements
-- Planning scroll-triggered or progress-based animations
-- Establishing brand motion identity
-- Choreographing multi-element sequences
+在以下场景中使用此 skill：
+- 创建 UI 动画（按钮、卡片、模态框、页面转场）
+- 设计微交互和反馈动画
+- 构建加载、成功或错误状态
+- 为插图或装饰元素添加动画
+- 规划滚动触发或基于进度的动画
+- 建立品牌运动识别
+- 编排多元素序列
 
-**Decision tree:**
-1. Does it serve a functional purpose (feedback, guidance)? → Timing rules for responsiveness
-2. Does it express brand personality? → Motion Personality archetypes
-3. Does it tell a story or guide attention? → Disney principles + choreography
-4. Is this a complex multi-element scene? → 1/3 Rule + stagger patterns
-
----
-
-## Quick Reference: 8-Step Checklist
-
-Before creating any animation:
-
-1. **Emotional target?** — joy, calm, urgency, elegance
-2. **Motion Personality?** — Playful, Premium, Corporate, Energetic
-3. **Primary property?** — position, scale, rotation, opacity
-4. **Duration?** — see duration table below
-5. **Easing family?** — entrance=decelerate, exit=accelerate
-6. **Hero element?** — apply staging principles
-7. **Secondary + ambient layers?** — add richness
-8. **1/3 rules?** — motion distance, simultaneous elements
+**决策树：**
+1. 它是否服务于功能目的（反馈、引导）？→ 使用响应性时间规则
+2. 它是否表达品牌个性？→ 使用运动个性原型
+3. 它是否讲述故事或引导注意力？→ 使用迪士尼原则 + 编排
+4. 这是否是一个复杂的多元素场景？→ 使用 1/3 规则 + 交错模式
 
 ---
 
-## Three Pillars (CRITICAL)
+## 快速参考：8 步检查清单
 
-Every animation must satisfy three pillars before any technical decisions:
+在创建任何动画之前：
 
-| Pillar | Question | Drives |
-|--------|----------|--------|
-| **Emotional Intent** | What should the viewer FEEL? | Easing, timing, amplitude |
-| **Visual Narrative** | What's the micro-story? | Setup → Action → Resolution |
-| **Motion Craft** | How do we make it believable? | Physics, secondary motion, paths |
-
-**Three motion layers** (flat animation = missing layers):
-- **Primary**: Main action the viewer follows
-- **Secondary**: Supporting richness (shadows, icons shifting)
-- **Ambient**: Background life (gradients, subtle pulses)
-
-> Deep dive: [director/core-philosophy.md](director/core-philosophy.md)
+1. **情感目标？** — 愉悦、平静、紧迫、优雅
+2. **运动个性？** — 活泼、高端、商务、活力
+3. **主要属性？** — 位置、缩放、旋转、透明度
+4. **持续时间？** — 参见下方的持续时间表
+5. **缓动族？** — 入场=减速，退场=加速
+6. **英雄元素？** — 应用舞台调度原则
+7. **次要 + 环境层？** — 增加丰富度
+8. **1/3 规则？** — 运动距离、同时运动的元素
 
 ---
 
-## Motion Personality
+## 三大支柱（关键）
 
-Select ONE archetype per project. Apply consistently.
+每个动画在进行任何技术决策之前必须满足三大支柱：
 
-| Archetype | Duration | Easing | Overshoot | Keywords |
-|-----------|----------|--------|-----------|----------|
-| **Playful** | 150-300ms | ease-out-back | 10-20% | fun, whimsical, bouncy, cute |
-| **Premium** | 350-600ms | cubic-bezier(0.4,0,0.2,1) | 0% | elegant, minimal, luxury, sophisticated |
-| **Corporate** | 200-400ms | cubic-bezier(0.2,0,0,1) | 0-3% | clean, professional, business, dashboard |
-| **Energetic** | 100-250ms | ease-out-expo | 15-30% | dynamic, energetic, bold, exciting |
+| 支柱 | 问题 | 驱动因素 |
+|------|------|----------|
+| **情感意图** | 观众应该感受到什么？ | 缓动、时间、幅度 |
+| **视觉叙事** | 微故事是什么？ | 准备 → 动作 → 解决 |
+| **运动工艺** | 我们如何让它可信？ | 物理、次要运动、路径 |
 
-**Default**: Corporate for UI, Playful for illustrations.
+**三层运动**（平面动画 = 缺少层次）：
+- **主要**：观众跟随的主动作
+- **次要**：支持性丰富度（阴影、图标偏移）
+- **环境**：背景生命力（渐变、微妙脉冲）
 
-**Brand Motion Identity** — define three constants:
-1. **Signature easing**: One curve for 80% of animations
-2. **Duration palette**: 3 durations (quick / standard / slow)
-3. **Entrance pattern**: One consistent entry style
-
-> Deep dive: [director/motion-personality.md](director/motion-personality.md)
+> 深入阅读：[director/core-philosophy.md](director/core-philosophy.md)
 
 ---
 
-## Property Selection
+## 运动个性
 
-| Effect Goal | Primary Property | Secondary Properties |
-|-------------|------------------|---------------------|
-| Entrance/Exit | position | opacity, scale |
-| Emphasis/Attention | scale | rotation (subtle), opacity pulse |
-| State Change | opacity, color | scale (press feedback) |
-| Direction/Flow | position | rotation (follow path) |
-| Depth/3D Feel | scale + shadow | position (parallax) |
-| Loading/Progress | rotation (spinner) | scale, opacity pulse |
-| Success | scale (pop) | color, rotation (checkmark draw) |
-| Error/Alert | position (shake) | color, rotation (wobble) |
+每个项目选择一个原型。保持一致地应用。
 
-**Simplicity threshold**: Use the minimum properties needed. One = direct. Two = polished. Three+ = potentially overwhelming.
+| 原型 | 持续时间 | 缓动 | 过冲 | 关键词 |
+|------|----------|------|------|--------|
+| **活泼** | 150-300ms | ease-out-back | 10-20% | 有趣、异想天开、弹跳、可爱 |
+| **高端** | 350-600ms | cubic-bezier(0.4,0,0.2,1) | 0% | 优雅、极简、奢华、精致 |
+| **商务** | 200-400ms | cubic-bezier(0.2,0,0,1) | 0-3% | 干净、专业、商业、仪表板 |
+| **活力** | 100-250ms | ease-out-expo | 15-30% | 动态、活力、大胆、令人兴奋 |
 
-> Deep dive: [reference/property-selection.md](reference/property-selection.md)
+**默认**：UI 使用商务，插图使用活泼。
 
----
+**品牌运动识别** — 定义三个常量：
+1. **标志性缓动**：80% 动画使用的一条曲线
+2. **持续时间调色板**：3 个持续时间（快速 / 标准 / 缓慢）
+3. **入场模式**：一种一致的进入风格
 
-## Duration Table
-
-| Element Type | Duration | Rationale |
-|-------------|----------|-----------|
-| Tooltip / micro-feedback | 80-120ms | Must feel instant |
-| Button press / toggle | 120-180ms | Responsive feedback |
-| Icon transition | 150-250ms | Clear state change |
-| Card enter / exit | 200-350ms | Spatial awareness |
-| Modal / dialog | 300-400ms | Focus shift |
-| Page transition | 400-600ms | Context switch |
-| Dramatic reveal | 600-1200ms | Theatrical build |
-
-**Distance scales duration**: 100px = base. 200px = 1.3x. 400px = 1.6x.
-
-**Enter > Exit**: Entrances 30-50% longer than exits. Users care about what appears.
-
-**Interactive feedback**:
-- Hover: <100ms
-- Press: <150ms
-- Release/settle: 200-300ms
-- Error shake: 300-400ms (2-3 oscillations)
-
-> Deep dive: [reference/timing-easing-tables.md](reference/timing-easing-tables.md)
+> 深入阅读：[director/motion-personality.md](director/motion-personality.md)
 
 ---
 
-## Easing Selection
+## 属性选择
 
-**Directional rules**:
-- **Entrance** → decelerate (fast start, gentle landing): ease-out family
-- **Exit** → accelerate (gentle start, fast departure): ease-in family
-- **On-screen** → smooth both ends: ease-in-out family
-- **Looping ambient** → seamless: sine-based ease-in-out
+| 效果目标 | 主要属性 | 次要属性 |
+|----------|----------|----------|
+| 入场/退场 | 位置 | 透明度、缩放 |
+| 强调/注意力 | 缩放 | 旋转（微妙）、透明度脉冲 |
+| 状态变化 | 透明度、颜色 | 缩放（按压反馈） |
+| 方向/流动 | 位置 | 旋转（跟随路径） |
+| 深度/3D 感 | 缩放 + 阴影 | 位置（视差） |
+| 加载/进度 | 旋转（旋转器） | 缩放、透明度脉冲 |
+| 成功 | 缩放（弹出） | 颜色、旋转（对勾绘制） |
+| 错误/警告 | 位置（抖动） | 颜色、旋转（摇晃） |
 
-**Industry standards**:
+**简洁阈值**：使用最少需要的属性。一个 = 直接。两个 = 精致。三个+ = 可能过于繁杂。
 
-| Standard | Cubic Bezier | Use For |
-|----------|-------------|---------|
-| Material Design 3 | (0.2, 0, 0, 1) | Default on-screen |
-| MD3 Emphasized | (0.05, 0.7, 0.1, 1) | Entrances, attention |
-| MD3 Accelerate | (0.3, 0, 1, 1) | Exits, dismissals |
-| Apple HIG | (0.25, 0.1, 0.25, 1) | Standard iOS |
-| Snappy UI | (0.2, 0, 0, 1) | Fast, decisive |
-| Gentle float | (0.4, 0, 0.2, 1) | Ambient, background |
-| Bounce settle | (0.175, 0.885, 0.32, 1.275) | Overshoot, playful |
-
-**Material-based easing**:
-
-| Material | Duration Scale | Overshoot |
-|----------|---------------|-----------|
-| Rigid (metal, stone) | 1.2x | 0% |
-| Elastic (rubber, gel) | 0.8x | 15-25% |
-| Fluid (water, paint) | 1.5x | 5% |
-| Paper (cards, sheets) | 1.0x | 3-5% |
-| Gas (smoke, fog) | 2.0x | 0% |
-| Glass (brittle) | 0.9x | 0% |
-
-> Deep dive: [reference/timing-easing-tables.md](reference/timing-easing-tables.md)
+> 深入阅读：[reference/property-selection.md](reference/property-selection.md)
 
 ---
 
-## Common Patterns
+## 持续时间表
 
-### Button Press (Playful)
-1. **Anticipation**: Scale to 0.97 (50ms, ease-out)
-2. **Squash**: Scale to [1.04, 0.96] (100ms, ease-in)
-3. **Follow through**: Overshoots to 1.02, settles to 1.0 (spring, 200ms)
-4. **Secondary**: Shadow shrinks during press, icon shifts down 2px
-5. **Total**: ~150ms press + 200ms settle
+| 元素类型 | 持续时间 | 原理 |
+|----------|----------|------|
+| 工具提示 / 微反馈 | 80-120ms | 必须感觉即时 |
+| 按钮按压 / 切换 | 120-180ms | 响应性反馈 |
+| 图标过渡 | 150-250ms | 清晰的状态变化 |
+| 卡片进入 / 退场 | 200-350ms | 空间感知 |
+| 模态框 / 对话框 | 300-400ms | 焦点转移 |
+| 页面转场 | 400-600ms | 上下文切换 |
+| 戏剧性揭示 | 600-1200ms | 戏剧化构建 |
 
-### Card Entrance (Premium)
-1. **Start**: 20px below target, opacity 0
-2. **Path**: Slight curve (10px X offset at midpoint)
-3. **Easing**: ease-out-cubic deceleration
-4. **Follow through**: Shadow arrives 50ms after card
-5. **Secondary**: Content fades in 100ms after card lands
-6. **Staging**: Other cards dim to 80%
+**距离缩放持续时间**：100px = 基准。200px = 1.3x。400px = 1.6x。
 
-### Success State (Playful)
-1. **Primary**: Scale pop with ease-out-back
-2. **Secondary**: Checkmark draws in
-3. **Ambient**: Subtle particle burst
-4. **Color**: Green fill
-5. **Total**: 300-400ms
+**入场 > 退场**：入场比退场长 30-50%。用户关心出现的内容。
 
-### Error Shake (Corporate)
-1. **Primary**: Position oscillates 2-3 times, ±10-15px horizontal
-2. **Easing**: ease-in-out for sharp stops
-3. **Color**: Red tint
-4. **Total**: 300-400ms
-5. **No overshoot**: Errors feel firm
+**交互反馈**：
+- 悬停：<100ms
+- 按压：<150ms
+- 释放/稳定：200-300ms
+- 错误抖动：300-400ms（2-3 次振荡）
 
-> More patterns: [patterns/entrance-exit.md](patterns/entrance-exit.md) | [patterns/state-feedback.md](patterns/state-feedback.md)
+> 深入阅读：[reference/timing-easing-tables.md](reference/timing-easing-tables.md)
 
 ---
 
-## Choreography Essentials
+## 缓动选择
 
-**Coordinated entry**:
-- Lead with the hero — primary element enters first or most prominently
-- Spatial consistency — all elements enter from same direction
-- Counter-motion — hero moves right → ambient moves left at 20-30% speed
+**方向规则**：
+- **入场** → 减速（快速开始，柔和着陆）：ease-out 族
+- **退场** → 加速（柔和开始，快速离开）：ease-in 族
+- **在屏** → 两端平滑：ease-in-out 族
+- **循环环境** → 无缝：基于 sine 的 ease-in-out
 
-**1/3 Rule (distance)**: No motion travels more than 1/3 of screen without a keyframe change.
+**行业标准**：
 
-**1/3 Rule (elements)**: With 3+ elements, no more than 1/3 in active motion simultaneously.
+| 标准 | 三次贝塞尔 | 用于 |
+|------|-----------|------|
+| Material Design 3 | (0.2, 0, 0, 1) | 默认在屏 |
+| MD3 强调 | (0.05, 0.7, 0.1, 1) | 入场、注意力 |
+| MD3 加速 | (0.3, 0, 1, 1) | 退场、关闭 |
+| Apple HIG | (0.25, 0.1, 0.25, 1) | 标准 iOS |
+| 干脆 UI | (0.2, 0, 0, 1) | 快速、果断 |
+| 柔和浮动 | (0.4, 0, 0.2, 1) | 环境、背景 |
+| 弹跳稳定 | (0.175, 0.885, 0.32, 1.275) | 过冲、活泼 |
 
-**Stagger budgets**:
+**基于材质的缓动**：
 
-| Pattern | Delay | Total Budget | Use Case |
-|---------|-------|-------------|----------|
-| Micro cascade | 20-40ms | <200ms | List items, grid cells |
-| Standard | 50-100ms | <400ms | Cards, panels, nav |
-| Dramatic | 100-200ms | <600ms | Hero sections |
-| Wave | 30-60ms | <500ms | Data visualizations |
+| 材质 | 持续时间缩放 | 过冲 |
+|------|-------------|------|
+| 刚性（金属、石头） | 1.2x | 0% |
+| 弹性（橡胶、凝胶） | 0.8x | 15-25% |
+| 流体（水、油漆） | 1.5x | 5% |
+| 纸张（卡片、纸张） | 1.0x | 3-5% |
+| 气体（烟雾、雾） | 2.0x | 0% |
+| 玻璃（易碎） | 0.9x | 0% |
 
-**Critical**: Total stagger must stay under 500ms.
-
-> Deep dive: [director/choreography.md](director/choreography.md)
-
----
-
-## Emotion-to-Motion Map
-
-| Emotion | Character | Path | Easing | Duration |
-|---------|-----------|------|--------|----------|
-| Joy | Bouncy, arcs | Curved, upward | ease-out-back | 200-400ms |
-| Calm | Smooth, flowing | Gentle curves | sine ease-in-out | 500-1000ms |
-| Urgency | Sharp, fast | Straight lines | ease-out | 100-200ms |
-| Sadness | Slow, downward | Drooping curves | cubic ease-in-out | 600-1200ms |
-| Surprise | Sudden, expanding | Radial outward | ease-out-expo | 150-300ms |
-| Elegance | Slow, controlled | Long arcs | (0.4,0,0.2,1) | 400-700ms |
-| Playfulness | Bouncy, irregular | Arcs, squiggly | ease-out-back | 200-350ms |
-
-**Path as language**: Angular = tense. Curved = friendly. Spiral = whimsical. Diagonal = purposeful. Vertical = growth/weight. Horizontal = progress.
-
-> Deep dive: [director/emotion-mapping.md](director/emotion-mapping.md)
+> 深入阅读：[reference/timing-easing-tables.md](reference/timing-easing-tables.md)
 
 ---
 
-## Weight Classification
+## 常见模式
 
-| Weight | Examples | Duration | Overshoot | Easing |
-|--------|----------|----------|-----------|--------|
-| Heavy | Modals, overlays | 300-500ms | 0% | Gentle, high damping |
-| Medium | Cards, panels | 200-350ms | 3-5% | Moderate |
-| Light | Tooltips, badges, icons | 80-200ms | 5-15% | Responsive |
+### 按钮按压（活泼）
+1. **预备**：缩放到 0.97（50ms，ease-out）
+2. **挤压**：缩放到 [1.04, 0.96]（100ms，ease-in）
+3. **跟随**：过冲到 1.02，稳定在 1.0（spring，200ms）
+4. **次要**：按压时阴影缩小，图标向下偏移 2px
+5. **总计**：~150ms 按压 + 200ms 稳定
 
----
+### 卡片入场（高端）
+1. **开始**：目标下方 20px，透明度 0
+2. **路径**：轻微曲线（中点处 10px X 偏移）
+3. **缓动**：ease-out-cubic 减速
+4. **跟随**：阴影在卡片到达后 50ms 出现
+5. **次要**：内容在卡片着陆后 100ms 淡入
+6. **舞台调度**：其他卡片变暗至 80%
 
-## Quality Rules
+### 成功状态（活泼）
+1. **主要**：带 ease-out-back 的缩放弹出
+2. **次要**：对勾绘制
+3. **环境**：微妙的粒子爆发
+4. **颜色**：绿色填充
+5. **总计**：300-400ms
 
-### CRITICAL — never break
-1. **Never linear for spatial movement** — always use easing curves (linear only for spinners, progress bars)
-2. **Never opacity-only** for important state changes — combine with position or scale
-3. **Never exceed 1/3 screen** without intermediate keyframe
-4. **Always three motion layers** — primary + secondary + ambient
+### 错误抖动（商务）
+1. **主要**：位置振荡 2-3 次，±10-15px 水平
+2. **缓动**：ease-in-out 用于尖锐停止
+3. **颜色**：红色色调
+4. **总计**：300-400ms
+5. **无过冲**：错误感觉坚定
 
-### HIGH — strongly follow
-1. Match duration to element type (see tables)
-2. Use directional easing (ease-out entrance, ease-in exit)
-3. Apply Disney principles (especially anticipation, follow-through)
-4. Maintain consistent personality across scene
-
-> Full checklist: [reference/quality-checklist.md](reference/quality-checklist.md)
-
----
-
-## Troubleshooting Quick Reference
-
-| Problem | Likely Cause | Fix |
-|---------|-------------|-----|
-| Looks robotic | Linear easing or no arcs | Add easing curves + arc paths |
-| Feels too slow | Duration too long for element type | Check duration table, use ease-out |
-| Feels cheap/flat | Missing secondary + ambient | Add shadow motion + background life |
-| Too distracting | Too many elements moving | Apply 1/3 rule, reduce amplitude |
-| No personality | Generic easing everywhere | Apply personality archetype consistently |
-
-> Deep dive: [reference/troubleshooting.md](reference/troubleshooting.md)
+> 更多模式：[patterns/entrance-exit.md](patterns/entrance-exit.md) | [patterns/state-feedback.md](patterns/state-feedback.md)
 
 ---
 
-## File Reference
+## 编排要点
 
-**Philosophy** (director/):
-- [core-philosophy.md](director/core-philosophy.md) — Three Pillars deep dive
-- [decision-framework.md](director/decision-framework.md) — Full decision pipeline
-- [disney-principles.md](director/disney-principles.md) — 12 principles, UI-adapted
-- [motion-personality.md](director/motion-personality.md) — 4 archetypes + brand identity
-- [emotion-mapping.md](director/emotion-mapping.md) — Emotion → motion + color psychology
-- [choreography.md](director/choreography.md) — Multi-element coordination
-- [narrative-structure.md](director/narrative-structure.md) — Micro-story framework
-- [context-adaptation.md](director/context-adaptation.md) — Platform, a11y, performance
+**协调入场**：
+- 以英雄元素为主导 — 主要元素首先或最突出地入场
+- 空间一致性 — 所有元素从同一方向入场
+- 反向运动 — 英雄向右移动 → 环境以 20-30% 速度向左移动
 
-**Reference** (reference/):
-- [timing-easing-tables.md](reference/timing-easing-tables.md) — Duration + easing lookups
-- [property-selection.md](reference/property-selection.md) — Property communication guide
-- [troubleshooting.md](reference/troubleshooting.md) — Animation smells + fixes
-- [quality-checklist.md](reference/quality-checklist.md) — Evaluation criteria
+**1/3 规则（距离）**：没有运动在没有关键帧变化的情况下穿越超过屏幕的 1/3。
 
-**Patterns** (patterns/):
-- [entrance-exit.md](patterns/entrance-exit.md) — Entrance/exit recipes
-- [state-feedback.md](patterns/state-feedback.md) — Success, error, loading, hover
-- [ambient-continuous.md](patterns/ambient-continuous.md) — Looping, breathing, parallax
-- [multi-element.md](patterns/multi-element.md) — Stagger + choreography recipes
+**1/3 规则（元素）**：有 3+ 个元素时，同时处于活跃运动的元素不超过 1/3。
+
+**交错预算**：
+
+| 模式 | 延迟 | 总预算 | 使用场景 |
+|------|------|--------|----------|
+| 微级联 | 20-40ms | <200ms | 列表项、网格单元 |
+| 标准 | 50-100ms | <400ms | 卡片、面板、导航 |
+| 戏剧性 | 100-200ms | <600ms | 英雄区域 |
+| 波浪 | 30-60ms | <500ms | 数据可视化 |
+
+**关键**：总交错必须保持在 500ms 以下。
+
+> 深入阅读：[director/choreography.md](director/choreography.md)
+
+---
+
+## 情感到运动映射
+
+| 情感 | 特征 | 路径 | 缓动 | 持续时间 |
+|------|------|------|------|----------|
+| 愉悦 | 弹跳、弧线 | 弯曲、向上 | ease-out-back | 200-400ms |
+| 平静 | 平滑、流动 | 柔和曲线 | sine ease-in-out | 500-1000ms |
+| 紧迫 | 尖锐、快速 | 直线 | ease-out | 100-200ms |
+| 悲伤 | 缓慢、向下 | 下垂曲线 | cubic ease-in-out | 600-1200ms |
+| 惊讶 | 突然、扩张 | 径向向外 | ease-out-expo | 150-300ms |
+| 优雅 | 缓慢、受控 | 长弧线 | (0.4,0,0.2,1) | 400-700ms |
+| 活泼 | 弹跳、不规则 | 弧线、弯曲 | ease-out-back | 200-350ms |
+
+**路径即语言**：棱角 = 紧张。弯曲 = 友好。螺旋 = 异想天开。对角线 = 有目的。垂直 = 成长/重量。水平 = 进步。
+
+> 深入阅读：[director/emotion-mapping.md](director/emotion-mapping.md)
+
+---
+
+## 重量分类
+
+| 重量 | 示例 | 持续时间 | 过冲 | 缓动 |
+|------|------|----------|------|------|
+| 重 | 模态框、覆盖层 | 300-500ms | 0% | 柔和、高阻尼 |
+| 中 | 卡片、面板 | 200-350ms | 3-5% | 中等 |
+| 轻 | 工具提示、徽章、图标 | 80-200ms | 5-15% | 响应性 |
+
+---
+
+## 质量规则
+
+### 关键 — 绝不违反
+1. **空间运动绝不使用线性** — 始终使用缓动曲线（线性仅用于旋转器、进度条）
+2. **重要状态变化绝不只用透明度** — 与位置或缩放结合
+3. **没有中间关键帧绝不穿越超过 1/3 屏幕**
+4. **始终三层运动** — 主要 + 次要 + 环境
+
+### 高 — 强烈遵循
+1. 持续时间与元素类型匹配（参见表格）
+2. 使用方向性缓动（ease-out 入场，ease-in 退场）
+3. 应用迪士尼原则（尤其是预备、跟随）
+4. 在场景中保持一致个性
+
+> 完整检查清单：[reference/quality-checklist.md](reference/quality-checklist.md)
+
+---
+
+## 故障排除快速参考
+
+| 问题 | 可能原因 | 修复 |
+|------|----------|------|
+| 看起来机械 | 线性缓动或没有弧线 | 添加缓动曲线 + 弧线路径 |
+| 感觉太慢 | 元素类型的持续时间过长 | 检查持续时间表，使用 ease-out |
+| 感觉廉价/平面 | 缺少次要 + 环境 | 添加阴影运动 + 背景生命力 |
+| 太分散注意力 | 太多元素在动 | 应用 1/3 规则，减少幅度 |
+| 没有个性 | 到处都是通用缓动 | 一致地应用个性原型 |
+
+> 深入阅读：[reference/troubleshooting.md](reference/troubleshooting.md)
+
+---
+
+## 文件参考
+
+**理念** (director/)：
+- [core-philosophy.md](director/core-philosophy.md) — 三大支柱深入探讨
+- [decision-framework.md](director/decision-framework.md) — 完整决策流程
+- [disney-principles.md](director/disney-principles.md) — 12 条原则，UI 适配
+- [motion-personality.md](director/motion-personality.md) — 4 种原型 + 品牌识别
+- [emotion-mapping.md](director/emotion-mapping.md) — 情感 → 运动 + 色彩心理学
+- [choreography.md](director/choreography.md) — 多元素协调
+- [narrative-structure.md](director/narrative-structure.md) — 微故事框架
+- [context-adaptation.md](director/context-adaptation.md) — 平台、无障碍、性能
+
+**参考** (reference/)：
+- [timing-easing-tables.md](reference/timing-easing-tables.md) — 持续时间 + 缓动查询
+- [property-selection.md](reference/property-selection.md) — 属性沟通指南
+- [troubleshooting.md](reference/troubleshooting.md) — 动画异味 + 修复
+- [quality-checklist.md](reference/quality-checklist.md) — 评估标准
+
+**模式** (patterns/)：
+- [entrance-exit.md](patterns/entrance-exit.md) — 入场/退场配方
+- [state-feedback.md](patterns/state-feedback.md) — 成功、错误、加载、悬停
+- [ambient-continuous.md](patterns/ambient-continuous.md) — 循环、呼吸、视差
+- [multi-element.md](patterns/multi-element.md) — 交错 + 编排配方

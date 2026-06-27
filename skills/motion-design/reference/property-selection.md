@@ -1,95 +1,95 @@
-# Property Selection
+# 属性选择
 
-## Position
+## 位置
 
-| Direction | Meaning |
+| 方向 | 含义 |
 |-----------|---------|
-| Upward | Growth, improvement, aspiration |
-| Downward | Settling, completion, grounding |
-| Leftward | Regression, backward, departure |
-| Rightward | Progression, forward, arrival |
-| Toward center | Focus, convergence |
-| Away from center | Distribution, expansion |
+| 向上 | 增长、提升、志向 |
+| 向下 | 沉淀、完成、扎根 |
+| 向左 | 倒退、后退、离开 |
+| 向右 | 前进、推进、到达 |
+| 向中心 | 聚焦、汇聚 |
+| 远离中心 | 分散、扩展 |
 
-## Scale
+## 缩放
 
-| Direction | Meaning |
+| 方向 | 含义 |
 |-----------|---------|
-| Scale up | Importance, activation, proximity |
-| Scale down | Deprioritization, distance |
-| Pulse | Attention, heartbeat, life |
-| Breathing | Presence, waiting |
+| 放大 | 重要性、激活、接近 |
+| 缩小 | 降低优先级、距离感 |
+| 脉冲 | 注意力、心跳、生命力 |
+| 呼吸 | 存在感、等待 |
 
-## Rotation
+## 旋转
 
-| Range | Meaning |
+| 范围 | 含义 |
 |-------|---------|
-| Small (5-15°) | Subtle adjustment |
-| Medium (45-90°) | Transformation |
-| Full (360°) | Completion, processing |
-| Continuous | Ongoing activity |
+| 小角度 (5-15°) | 细微调整 |
+| 中角度 (45-90°) | 转变 |
+| 完整 (360°) | 完成、处理中 |
+| 连续 | 持续活动 |
 
-## Opacity
+## 透明度
 
-| Direction | Meaning |
+| 方向 | 含义 |
 |-----------|---------|
-| Fade in | Arrival, enablement |
-| Fade out | Departure, disablement |
-| Partial | Secondary, disabled state |
+| 淡入 | 到达、启用 |
+| 淡出 | 离开、禁用 |
+| 部分 | 次要、禁用状态 |
 
-**Rule**: NEVER opacity alone for important state changes. Combine with position or scale.
+**规则**：永远不要单独使用透明度来表达重要的状态变化。应结合位置或缩放。
 
-## Color
+## 颜色
 
-| Transition | Meaning |
+| 过渡 | 含义 |
 |-----------|---------|
-| To green | Success, go |
-| To red | Error, stop |
-| To blue | Trust, active |
-| To gray | Disabled, inactive |
-| Brightening | Activation, focus |
-| Dimming | Deactivation, background |
+| 变为绿色 | 成功、通过 |
+| 变为红色 | 错误、停止 |
+| 变为蓝色 | 信任、激活 |
+| 变为灰色 | 禁用、未激活 |
+| 变亮 | 激活、聚焦 |
+| 变暗 | 取消激活、背景 |
 
-## Combined Properties
+## 组合属性
 
-| Combination | Best For |
+| 组合 | 最适用于 |
 |-------------|----------|
-| Position + Opacity | Content appearing/disappearing |
-| Scale + Opacity | Cards, modals, notifications |
-| Position + Scale | Selected items, focused content |
-| Rotation + Scale | Celebrations, playful activation |
-| Position + Rotation | Organic transitions |
-| Color + Scale | State emphasis |
+| 位置 + 透明度 | 内容出现/消失 |
+| 缩放 + 透明度 | 卡片、模态框、通知 |
+| 位置 + 缩放 | 选中项、聚焦内容 |
+| 旋转 + 缩放 | 庆祝、趣味激活 |
+| 位置 + 旋转 | 有机过渡 |
+| 颜色 + 缩放 | 状态强调 |
 
-Primary property carries meaning; secondary adds polish. Two properties is the sweet spot.
+主要属性承载含义；次要属性增添润色。两种属性的组合是最佳平衡点。
 
-## Property Selection by Goal
+## 按目标选择属性
 
-| Goal | Primary | Secondary | Avoid |
+| 目标 | 主要属性 | 次要属性 | 避免使用 |
 |------|---------|-----------|-------|
-| Entrance | position | opacity | rotation |
-| Exit | position | opacity | scale up |
-| Button press | scale | color | position |
-| Hover | scale or color | opacity | position |
-| Success | scale | color + opacity | position |
-| Error | position (shake) | color | scale |
-| Loading | rotation | opacity | position |
-| Toggle | position | color | rotation |
-| Notification | position + scale | opacity | rotation |
-| Delete | scale + opacity | position | grow |
-| Selection | scale | color, opacity | rotation |
-| Progress | position or scale | color | opacity |
+| 入场 | 位置 | 透明度 | 旋转 |
+| 退场 | 位置 | 透明度 | 放大 |
+| 按钮按下 | 缩放 | 颜色 | 位置 |
+| 悬停 | 缩放或颜色 | 透明度 | 位置 |
+| 成功 | 缩放 | 颜色 + 透明度 | 位置 |
+| 错误 | 位置（抖动） | 颜色 | 缩放 |
+| 加载 | 旋转 | 透明度 | 位置 |
+| 切换 | 位置 | 颜色 | 旋转 |
+| 通知 | 位置 + 缩放 | 透明度 | 旋转 |
+| 删除 | 缩放 + 透明度 | 位置 | 放大 |
+| 选中 | 缩放 | 颜色、透明度 | 旋转 |
+| 进度 | 位置或缩放 | 颜色 | 透明度 |
 
-## Performance
+## 性能
 
-| Property | Performance |
+| 属性 | 性能 |
 |----------|-------------|
-| transform (translate, scale, rotate) | Excellent — GPU-accelerated |
-| opacity | Excellent — GPU-accelerated |
-| color / background-color | Good — triggers paint |
-| clip-path | Good — GPU on modern browsers |
-| width / height | Poor — triggers layout |
-| margin / padding | Poor — triggers layout |
-| box-shadow | Poor — expensive paint |
+| transform (translate, scale, rotate) | 优秀 — GPU 加速 |
+| 透明度 | 优秀 — GPU 加速 |
+| 颜色 / 背景色 | 良好 — 触发重绘 |
+| 裁剪路径 (clip-path) | 良好 — 现代浏览器 GPU 加速 |
+| 宽度 / 高度 | 较差 — 触发重排 |
+| 外边距 / 内边距 | 较差 — 触发重排 |
+| 盒子阴影 | 较差 — 绘制开销大 |
 
-**Rule**: Prefer transform + opacity for all motion.
+**规则**：优先使用 transform + 透明度 来实现所有动效。

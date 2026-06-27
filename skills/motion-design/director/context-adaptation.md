@@ -1,83 +1,83 @@
-# Context Adaptation
+# 上下文适配
 
-## Platform Scaling
+## 平台缩放
 
-| Platform | Duration Modifier | Complexity | Physics |
+| 平台 | 时长系数 | 复杂度 | 物理效果 |
 |----------|------------------|------------|---------|
-| Desktop | 1.0x (baseline) | Full | All types |
-| Tablet | 0.9x | Standard | Most types |
-| Mobile | 0.8x | Reduced (1-2 properties) | Snappy only |
-| Watch | 0.6x | Minimal (1 property) | None |
-| TV/Kiosk | 1.3x | Full | All types |
+| 桌面端 | 1.0x (基准) | 完整 | 所有类型 |
+| 平板 | 0.9x | 标准 | 大多数类型 |
+| 移动端 | 0.8x | 降低 (1-2 个属性) | 仅干脆利落 |
+| 手表 | 0.6x | 极简 (1 个属性) | 无 |
+| 电视/自助终端 | 1.3x | 完整 | 所有类型 |
 
-**Mobile rules**: prefer opacity + transform; touch feedback <100ms; reduce stagger budgets by 30%; avoid parallax
-**Desktop opportunities**: hover states, cursor tracking, multi-column stagger, spatial choreography
+**移动端规则**: 优先使用 opacity + transform；触控反馈 <100ms；将 stagger 预算减少 30%；避免视差
+**桌面端机会**: 悬停状态、光标跟踪、多列交错、空间编排
 
-## Accessibility
+## 无障碍
 
-### prefers-reduced-motion
+### prefers-reduced-motion（偏好减少动画）
 
-| Original Motion | Reduced Alternative |
+| 原始动画 | 减少后的替代方案 |
 |----------------|-------------------|
-| Slide entrance | Opacity fade only |
-| Bounce/spring | Instant or simple ease-out |
-| Parallax | Static positioning |
-| Auto-playing | Paused, user-initiated |
-| Complex choreography | Single fade |
-| Continuous ambient | Static or subtle opacity pulse |
+| 滑入 | 仅透明度淡入 |
+| 弹跳/弹性 | 瞬间或简单 ease-out |
+| 视差 | 静态定位 |
+| 自动播放 | 暂停，用户触发 |
+| 复杂编排 | 单次淡入 |
+| 持续环境动画 | 静态或微妙的透明度脉冲 |
 
-Reduced motion means: remove spatial movement, keep opacity, remove spring easing, reduce duration 50%+, never auto-play loops.
+减少动画意味着：移除空间移动，保留透明度，移除弹性缓动，时长减少 50% 以上，绝不自动播放循环。
 
-### Vestibular Triggers (avoid or provide alternatives)
-- Large-scale zoom, full-screen position transitions
-- Spinning elements >100px, parallax >2 layers, rapid direction changes
+### 前庭触发（避免或提供替代方案）
+- 大尺度缩放，全屏位置过渡
+- 旋转元素 >100px，视差 >2 层，快速方向变化
 
-### Cognitive Accessibility
-- Same interaction = same animation every time
-- Pause controls for animations >5 seconds
-- Don't convey critical info through motion alone
+### 认知无障碍
+- 相同交互 = 每次相同动画
+- 动画时长 >5 秒时提供暂停控件
+- 不要仅通过动画传达关键信息
 
-## Performance Budgets
+## 性能预算
 
-| Tier | Properties | Max Elements |
+| 层级 | 属性 | 最大元素数 |
 |------|-----------|-------------|
-| Optimal | transform, opacity | Unlimited (GPU) |
-| Good | + color, clip-path | 10-15 |
-| Acceptable | + width, height, margin | 5-8 |
-| Avoid | box-shadow, border-radius, filter | 1-3 |
+| 最佳 | transform, opacity | 无限 (GPU) |
+| 良好 | + color, clip-path | 10-15 |
+| 可接受 | + width, height, margin | 5-8 |
+| 避免 | box-shadow, border-radius, filter | 1-3 |
 
-- Target 60fps (16.67ms/frame); animation logic <10ms/frame
-- will-change sparingly; keep animated elements <20 per viewport
-- Stagger reduces peak load vs simultaneous
-- Fallback: 30fps acceptable for ambient
+- 目标 60fps (16.67ms/帧)；动画逻辑 <10ms/帧
+- 谨慎使用 will-change；保持视口内动画元素 <20 个
+- Stagger 相比同时动画可降低峰值负载
+- 回退：环境动画 30fps 可接受
 
-## Content Type Adaptation
+## 内容类型适配
 
-| Content Type | Personality | Duration | Motion Density |
+| 内容类型 | 风格 | 时长 | 动画密度 |
 |-------------|-------------|----------|---------------|
-| Financial | Corporate/Premium | 250-500ms | Low |
-| Social media | Playful | 150-300ms | Medium |
-| Enterprise SaaS | Corporate | 200-400ms | Low |
-| Gaming | Energetic | 100-250ms | High |
-| Healthcare | Corporate/Calm | 300-600ms | Very low |
-| E-commerce | Varies | 200-400ms | Medium |
-| Editorial | Premium | 350-600ms | Low |
-| Children's apps | Playful | 150-300ms | High |
+| 金融 | 商务/高端 | 250-500ms | 低 |
+| 社交媒体 | 活泼 | 150-300ms | 中 |
+| 企业 SaaS | 商务 | 200-400ms | 低 |
+| 游戏 | 活力 | 100-250ms | 高 |
+| 医疗 | 商务/平静 | 300-600ms | 极低 |
+| 电商 | 多变 | 200-400ms | 中 |
+| 编辑 | 高端 | 350-600ms | 低 |
+| 儿童应用 | 活泼 | 150-300ms | 高 |
 
-## Responsive Motion
+## 响应式动画
 
-| Container Width | Max Displacement | Duration |
+| 容器宽度 | 最大位移 | 时长 |
 |----------------|-----------------|----------|
-| <400px | 20% of width | 0.8x |
-| 400-800px | 25% of width | 1.0x |
-| 800-1200px | 20% of width | 1.0x |
-| >1200px | 15% of width | 1.1x |
+| <400px | 宽度的 20% | 0.8x |
+| 400-800px | 宽度的 25% | 1.0x |
+| 800-1200px | 宽度的 20% | 1.0x |
+| >1200px | 宽度的 15% | 1.1x |
 
-- Small viewport: sequential, one element at a time
-- Medium: standard stagger, 2-3 columns
-- Large: full choreography, center-out stagger, parallax
+- 小视口：顺序，一次一个元素
+- 中视口：标准 stagger，2-3 列
+- 大视口：完整编排，从中心向外 stagger，视差
 
-## Dark Mode
-- Reduce motion intensity 10-20% (bright on dark = more impact)
-- Subtler ambient motion; careful with opacity values
-- Avoid pure white flashes
+## 深色模式
+- 动画强度降低 10-20%（亮色在深色上 = 更强烈的冲击）
+- 更微妙的环境动画；注意透明度值
+- 避免纯白色闪烁

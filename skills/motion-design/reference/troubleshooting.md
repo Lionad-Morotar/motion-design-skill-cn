@@ -1,73 +1,73 @@
-# Troubleshooting
+# 故障排查
 
-## Looks Robotic
-- Linear easing → use ease-out (entrance) or ease-in-out
-- Straight paths → add 10-20px arc at midpoint
-- Uniform timing → stagger 50-100ms between elements
-- Everything synced → offset start/stop 50-150ms
-- No secondary → add shadow, icon reaction, ambient
+## 看起来过于机械
+- 线性缓动（Linear easing）→ 使用 ease-out（入场）或 ease-in-out
+- 直线路径 → 在中点处添加 10-20px 弧线
+- 统一时间 → 元素之间错开 50-100ms
+- 所有动画同步 → 起止时间偏移 50-150ms
+- 没有次级动画 → 添加阴影、图标反应、环境动画
 
-## Feels Too Slow
-- Duration exceeds type budget → check duration table
-- ease-in-out when ease-out works → ease-out feels faster
-- Too much anticipation → reduce to 10% or remove
-- Stagger exceeded → total <500ms
-- Overshoot settle too long → increase damping
+## 感觉太慢
+- 持续时间超出类型预算 → 检查持续时间表
+- 可以用 ease-out 却用了 ease-in-out → ease-out 感觉更快
+- 预备动作过多 → 减少到 10% 或移除
+- 错开时间超限 → 总计 <500ms
+- 过冲（Overshoot）收敛太慢 → 增大阻尼
 
-## Feels Too Fast / Jarring
-- Duration below minimum → modals 300ms+, pages 400ms+
-- No easing → add ease-out minimum
-- Missing resolution → add 50-100ms settle
-- No anticipation on large motion → add 100-200ms wind-up
+## 感觉太快 / 突兀
+- 持续时间低于最低值 → 模态框 300ms+，页面 400ms+
+- 没有缓动 → 至少添加 ease-out
+- 缺少收敛 → 添加 50-100ms 收敛时间
+- 大幅运动没有预备动作 → 添加 100-200ms 蓄力
 
-## Feels Cheap / Flat
-- Only primary motion → add secondary + ambient
-- Opacity-only → combine with position or scale
-- Same easing everywhere → vary primary vs secondary
-- No follow-through → child elements trail 50-150ms
-- No overshoot → add 3-10%
+## 感觉廉价 / 平淡
+- 只有主运动 → 添加次级 + 环境动画
+- 只有透明度变化 → 结合位置或缩放
+- 所有动画使用相同缓动 → 区分主运动与次级运动
+- 没有跟随动作 → 子元素拖后 50-150ms
+- 没有过冲 → 添加 3-10%
 
-## Too Distracting
-- Too many moving → 1/3 rule
-- Amplitude too large → reduce to minimum
-- Competing heroes → one per moment, dim rest
-- Ambient too prominent → 10-20% amplitude, slower
-- No breathing room → 100-200ms pause between beats
+## 过于分散注意力
+- 移动元素过多 → 遵循 1/3 规则
+- 幅度过大 → 降至最小值
+- 多个焦点竞争 → 每个时刻只有一个焦点，其余调暗
+- 环境动画过于突出 → 幅度 10-20%，速度更慢
+- 没有喘息空间 → 节拍之间留出 100-200ms 停顿
 
-## No Personality
-- Default easing → apply archetype's signature
-- Same duration for all → use personality palette
-- No consistent entrance → define one for project
-- Mixed archetypes → pick one for 90%+
+## 缺乏个性
+- 默认缓动 → 应用原型的标志性缓动
+- 所有动画持续时间相同 → 使用个性调色板
+- 没有统一的入场方式 → 为项目定义一个
+- 混合原型 → 90% 以上使用一种
 
-## Inconsistent Feel
-- Different easing same-type → standardize per motion type
-- Duration varies same type → use palette consistently
-- Entry direction changes → one origin everywhere
-- Overshoot inconsistent → apply rules consistently
+## 感觉不一致
+- 同类型动画使用不同缓动 → 按运动类型标准化
+- 同类型动画持续时间不同 → 一致使用调色板
+- 入场方向变化 → 统一原点
+- 过冲不一致 → 一致应用规则
 
-## Performance (Dropped Frames)
-- Animating width/height/margin → use transform
-- Too many elements → <20 per viewport
-- Complex shadows/filters → simplify or pre-render
-- No GPU acceleration → transform + opacity
-- All simultaneous → stagger to spread load
+## 性能问题（掉帧）
+- 动画 width/height/margin → 使用 transform
+- 元素过多 → 视口内 <20 个
+- 复杂阴影/滤镜 → 简化或预渲染
+- 没有 GPU 加速 → 使用 transform + opacity
+- 全部同时动画 → 错开以分散负载
 
-## Quick Diagnostic
+## 快速诊断
 
-1. No linear on spatial movement
-2. Duration matches element type
-3. Primary + secondary layers
-4. Consistent personality
-5. Directional easing correct
-6. 1/3 screen rule
-7. 1/3 element rule
-8. Follow-through present
-9. Every motion has purpose
-10. Fine on 100th viewing
+1. 空间运动不使用线性缓动
+2. 持续时间匹配元素类型
+3. 主运动 + 次级运动层
+4. 个性一致
+5. 方向缓动正确
+6. 1/3 屏幕规则
+7. 1/3 元素规则
+8. 存在跟随动作
+9. 每个运动都有目的
+10. 第 100 次观看依然舒适
 
-## Personality Mistakes
-- **Playful**: overshoot >25% = broken; not everything bounces; short+bounce = glitchy
-- **Premium**: too subtle = invisible; too slow = waiting; zero = broken
-- **Corporate**: too conservative = boring; playful easing breaks trust; identical = monotonous
-- **Energetic**: max everywhere = nothing stands out; too many particles; no settle = chaos
+## 个性错误
+- **活泼（Playful）**：过冲 >25% = 破碎；不是所有东西都弹跳；短促+弹跳 = 故障感
+- **高端（Premium）**：过于微妙 = 看不见；太慢 = 等待；零动画 = 破碎
+- **商务（Corporate）**：过于保守 = 无聊；活泼缓动破坏信任；完全一致 = 单调
+- **活力（Energetic）**：处处极致 = 没有重点；粒子过多；没有收敛 = 混乱

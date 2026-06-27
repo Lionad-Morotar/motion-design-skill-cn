@@ -1,106 +1,106 @@
-# Timing & Easing Tables
+# 时间与缓动表
 
-## Duration by Element Type
+## 按元素类型划分的持续时间
 
-| Element | Duration |
+| 元素 | 持续时间 |
 |---------|----------|
-| Tooltip / micro-feedback | 80-120ms |
-| Button / toggle | 120-180ms |
-| Icon transition | 150-250ms |
-| Card enter/exit | 200-350ms |
-| Modal / dialog | 300-400ms |
-| Page transition | 400-600ms |
-| Dramatic reveal | 600-1200ms |
-| Ambient | 2000-20000ms |
+| 工具提示 / 微反馈 | 80-120ms |
+| 按钮 / 切换 | 120-180ms |
+| 图标过渡 | 150-250ms |
+| 卡片进入/退出 | 200-350ms |
+| 模态框 / 对话框 | 300-400ms |
+| 页面过渡 | 400-600ms |
+| 戏剧性展示 | 600-1200ms |
+| 环境氛围 | 2000-20000ms |
 
-## Distance-Duration Scaling
+## 距离-持续时间缩放
 
-50px=0.8x | 100px=1.0x | 200px=1.3x | 300px=1.5x | 400px=1.6x | Full screen=1.8-2.0x
+50px=0.8x | 100px=1.0x | 200px=1.3x | 300px=1.5x | 400px=1.6x | 全屏=1.8-2.0x
 
-## Enter vs. Exit
-Entrance = base (100%). Exit = 65-75% of entrance.
+## 进入与退出
+进入 = 基准（100%）。退出 = 进入的 65-75%。
 
-## Interactive Feedback
+## 交互反馈
 
-| Interaction | Max Latency |
+| 交互 | 最大延迟 |
 |------------|-------------|
-| Hover | <100ms |
-| Press/tap | <150ms |
-| Release/settle | 200-300ms |
-| Error shake | 300-400ms |
-| Long press | 500-800ms |
-| Drag start | <50ms |
+| 悬停 | <100ms |
+| 按下/点击 | <150ms |
+| 释放/稳定 | 200-300ms |
+| 错误抖动 | 300-400ms |
+| 长按 | 500-800ms |
+| 拖动开始 | <50ms |
 
-## Duration by Personality
+## 按风格划分的持续时间
 
-| Personality | Quick | Standard | Slow |
+| 风格 | 快速 | 标准 | 缓慢 |
 |------------|-------|----------|------|
-| Playful | 150ms | 250ms | 400ms |
-| Premium | 350ms | 500ms | 800ms |
-| Corporate | 200ms | 300ms | 450ms |
-| Energetic | 100ms | 180ms | 300ms |
+| 活泼 | 150ms | 250ms | 400ms |
+| 高端 | 350ms | 500ms | 800ms |
+| 商务 | 200ms | 300ms | 450ms |
+| 活力 | 100ms | 180ms | 300ms |
 
-## Easing: Directional Rules
+## 缓动：方向规则
 
-Entrance=ease-out | Exit=ease-in | On-screen=ease-in-out | Looping=sine | Rotation/progress=linear
+进入=ease-out | 退出=ease-in | 在屏幕上=ease-in-out | 循环=sine | 旋转/进度=linear
 
-## Easing: Industry Standards
+## 缓动：行业标准
 
-| Name | Cubic Bezier | Use |
+| 名称 | 三次贝塞尔曲线 | 用途 |
 |------|-------------|-----|
-| MD3 Standard | (0.2, 0, 0, 1) | Default on-screen |
-| MD3 Emphasized | (0.05, 0.7, 0.1, 1) | Entrances |
-| MD3 Accelerate | (0.3, 0, 1, 1) | Exits |
-| MD3 Decelerate | (0, 0, 0, 1) | Entering |
-| Apple HIG | (0.25, 0.1, 0.25, 1) | iOS default |
-| Apple Spring | stiffness:300 damping:20 | Interactive |
-| Snappy UI | (0.2, 0, 0, 1) | Fast, decisive |
-| Gentle float | (0.4, 0, 0.2, 1) | Ambient |
-| Bounce settle | (0.175, 0.885, 0.32, 1.275) | Playful |
-| Elastic snap | (0.68, -0.55, 0.265, 1.55) | Dramatic |
+| MD3 标准 | (0.2, 0, 0, 1) | 默认在屏幕上 |
+| MD3 强调 | (0.05, 0.7, 0.1, 1) | 进入 |
+| MD3 加速 | (0.3, 0, 1, 1) | 退出 |
+| MD3 减速 | (0, 0, 0, 1) | 进入中 |
+| Apple HIG | (0.25, 0.1, 0.25, 1) | iOS 默认 |
+| Apple 弹簧 | stiffness:300 damping:20 | 交互 |
+| 敏捷 UI | (0.2, 0, 0, 1) | 快速、果断 |
+| 轻柔浮动 | (0.4, 0, 0.2, 1) | 环境氛围 |
+| 弹跳稳定 | (0.175, 0.885, 0.32, 1.275) | 活泼 |
+| 弹性吸附 | (0.68, -0.55, 0.265, 1.55) | 戏剧性 |
 
-## Material-Based Easing
+## 基于材质的缓动
 
-| Material | Duration Scale | Overshoot |
+| 材质 | 持续时间缩放 | 过冲 |
 |----------|---------------|-----------|
-| Rigid (metal) | 1.2x | 0% |
-| Elastic (rubber) | 0.8x | 15-25% |
-| Fluid (water) | 1.5x | 5% |
-| Paper (cards) | 1.0x | 3-5% |
-| Gas (smoke) | 2.0x | 0% |
-| Glass | 0.9x | 0% |
+| 刚性（金属） | 1.2x | 0% |
+| 弹性（橡胶） | 0.8x | 15-25% |
+| 流体（水） | 1.5x | 5% |
+| 纸张（卡片） | 1.0x | 3-5% |
+| 气体（烟雾） | 2.0x | 0% |
+| 玻璃 | 0.9x | 0% |
 
-## Spring Parameters
+## 弹簧参数
 
-| Feel | Stiffness | Damping |
+| 手感 | 刚度 | 阻尼 |
 |------|-----------|---------|
-| Very stiff | 400+ | 25-30 |
-| Standard | 250-350 | 18-24 |
-| Bouncy | 150-250 | 10-15 |
-| Very bouncy | 100-200 | 5-10 |
-| Gentle | 100-150 | 20-25 |
+| 非常硬 | 400+ | 25-30 |
+| 标准 | 250-350 | 18-24 |
+| 有弹性 | 150-250 | 10-15 |
+| 非常有弹性 | 100-200 | 5-10 |
+| 轻柔 | 100-150 | 20-25 |
 
-Damping: <1.0=oscillates, 1.0=fastest no-oscillation, >1.0=slow settle.
+阻尼：<1.0=振荡，1.0=最快无振荡，>1.0=缓慢稳定。
 
-## Stagger Patterns
+## 交错模式
 
-| Pattern | Delay | Budget |
+| 模式 | 延迟 | 预算 |
 |---------|------|--------|
-| Micro cascade | 20-40ms | <200ms |
-| Standard | 50-100ms | <400ms |
-| Dramatic | 100-200ms | <600ms |
-| Wave | 30-60ms | <500ms |
+| 微级联 | 20-40ms | <200ms |
+| 标准 | 50-100ms | <400ms |
+| 戏剧性 | 100-200ms | <600ms |
+| 波浪 | 30-60ms | <500ms |
 
-Direction: top-to-bottom (lists) | L-to-R (horizontal) | center-out (hero) | random (organic) | reverse (exits)
+方向：从上到下（列表） | 从左到右（水平） | 从中心向外（主视觉） | 随机（有机） | 反向（退出）
 
-Total stagger MUST stay <500ms.
+总交错时间必须保持 <500ms。
 
-## Overshoot Budget
+## 过冲预算
 
-| Context | Overshoot |
+| 场景 | 过冲 |
 |---------|-----------|
-| Success | 5-10% |
-| Error | 0% |
-| Feedback | 2-5% |
-| Celebration | 15-25% |
-| Premium | 0% |
+| 成功 | 5-10% |
+| 错误 | 0% |
+| 反馈 | 2-5% |
+| 庆祝 | 15-25% |
+| 高端 | 0% |

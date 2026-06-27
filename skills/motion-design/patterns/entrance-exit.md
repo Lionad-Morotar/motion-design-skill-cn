@@ -1,82 +1,82 @@
-# Entrance & Exit Patterns
+# 进入与退出模式
 
-## Entrance Strategies
+## 进入策略
 
-### 1. Direct Entrance (Slide In)
-- Position + opacity; offset 20-40px + opacity 0 → final position + opacity 1
-- Easing: ease-out; duration 200-350ms
+### 1. 直接进入（滑入）
+- 位置 + 不透明度；偏移 20-40px + 不透明度 0 → 最终位置 + 不透明度 1
+- 缓动：ease-out；时长 200-350ms
 
-| Personality | Offset | Easing | Overshoot |
-|------------|--------|--------|-----------|
-| Playful | 30-50px | ease-out-back | 10-15% |
-| Premium | 15-25px | (0.4, 0, 0.2, 1) | 0% |
-| Corporate | 20-30px | (0.2, 0, 0, 1) | 0-3% |
-| Energetic | 40-80px | ease-out-expo | 15-25% |
+| 性格 | 偏移 | 缓动 | 过冲 |
+|------|------|------|------|
+| 活泼 | 30-50px | ease-out-back | 10-15% |
+| 高端 | 15-25px | (0.4, 0, 0.2, 1) | 0% |
+| 商务 | 20-30px | (0.2, 0, 0, 1) | 0-3% |
+| 活力 | 40-80px | ease-out-expo | 15-25% |
 
-Direction: below=arrival, right=forward, left=back, above=dropdown/authority.
+方向：下方=到达，右侧=前进，左侧=后退，上方=下拉/权威。
 
-### 2. Emergent Entrance (Scale In)
-- Scale + opacity; start 85-95% + opacity 0 → 100% + opacity 1
-- Duration 250-400ms
+### 2. 渐现进入（缩放进入）
+- 缩放 + 不透明度；起始 85-95% + 不透明度 0 → 100% + 不透明度 1
+- 时长 250-400ms
 
-| Personality | Start Scale | Easing | Overshoot |
-|------------|------------|--------|-----------|
-| Playful | 70-80% | ease-out-back | 10-20% |
-| Premium | 95-98% | (0.4, 0, 0.2, 1) | 0% |
-| Corporate | 90-95% | (0.2, 0, 0, 1) | 0-3% |
-| Energetic | 50-70% | ease-out-expo | 15-30% |
+| 性格 | 起始缩放 | 缓动 | 过冲 |
+|------|----------|------|------|
+| 活泼 | 70-80% | ease-out-back | 10-20% |
+| 高端 | 95-98% | (0.4, 0, 0.2, 1) | 0% |
+| 商务 | 90-95% | (0.2, 0, 0, 1) | 0-3% |
+| 活力 | 50-70% | ease-out-expo | 15-30% |
 
-Best for: modals, dialogs, notifications, popovers, tooltips.
+最适合：模态框、对话框、通知、弹出框、工具提示。
 
-### 3. Reveal Entrance (Clip/Mask)
-- clip-path or mask + opacity; 300-500ms, ease-out
-- Directions: top-to-bottom (dramatic), L-to-R (reading order), center-out (focus), edge-in (contained)
+### 3. 揭示进入（裁剪/遮罩）
+- clip-path 或遮罩 + 不透明度；300-500ms，ease-out
+- 方向：从上到下（戏剧性），从左到右（阅读顺序），从中心向外（聚焦），从边缘向内（收敛）
 
-### 4. Assembled Entrance (Multi-Part)
-- Parts arrive from different positions; stagger 50-100ms; total 300-600ms
-- Best for: icon assembly, logo builds, data viz construction
+### 4. 组装进入（多部分）
+- 各部分从不同位置到达；交错 50-100ms；总计 300-600ms
+- 最适合：图标组装、标志构建、数据可视化构建
 
-## Exit Strategies
+## 退出策略
 
-**Rule**: Exits = 65-75% of entrance duration.
+**规则**：退出 = 进入时长的 65-75%。
 
-### 1. Direct Exit (Slide Out)
-- Offset 20-40px + opacity 0; ease-in; 150-250ms
+### 1. 直接退出（滑出）
+- 偏移 20-40px + 不透明度 0；ease-in；150-250ms
 
-### 2. Dissolve Exit (Fade Out)
-- Opacity (+ optional scale to 98%); ease-in; 150-250ms
-- Best for: gentle departures, backgrounding, crossfades
+### 2. 溶解退出（淡出）
+- 不透明度（+ 可选缩放至 98%）；ease-in；150-250ms
+- 最适合：温和离开、背景化、交叉淡入淡出
 
-### 3. Collapse Exit (Shrink Out)
-- Scale 85-95% + opacity 0; ease-in; 150-250ms
-- Best for: deletion, closing modals, dismissal
+### 3. 折叠退出（收缩退出）
+- 缩放 85-95% + 不透明度 0；ease-in；150-250ms
+- 最适合：删除、关闭模态框、解除
 
-### 4. Transfer Exit (Move Away)
-- Position toward destination + scale shrink; ease-in-out; 250-400ms
-- Best for: add-to-cart, save-to-collection, move-to-folder
+### 4. 转移退出（移开）
+- 位置朝向目标 + 缩放收缩；ease-in-out；250-400ms
+- 最适合：加入购物车、保存到收藏、移动到文件夹
 
-## Entrance-Exit Continuity
-- Eye follows naturally from exit to entrance
-- Exit point near entry point when possible
-- 100-150ms timing overlap between exit and entrance
-- Same easing family for paired entrance-exit
+## 进入-退出连续性
+- 视线自然地从退出跟随到进入
+- 尽可能使退出点靠近进入点
+- 退出和进入之间有 100-150ms 的时间重叠
+- 配对的进入-退出使用相同的缓动族
 
-## Common Recipes
+## 常见配方
 
-### Notification Slide-In
-1. Slide from right + opacity (250ms, ease-out)
-2. Overshoot 3-5% (corporate) or 10-15% (playful)
-3. Icon appears (100ms, 50ms delay)
+### 通知滑入
+1. 从右侧滑入 + 不透明度（250ms，ease-out）
+2. 过冲 3-5%（商务）或 10-15%（活泼）
+3. 图标出现（100ms，延迟 50ms）
 
-### Toast Dismiss
-1. Slide toward edge + opacity (180ms, ease-in)
-2. Remaining toasts shift up (200ms, ease-in-out)
+### 提示消失
+1. 向边缘滑动 + 不透明度（180ms，ease-in）
+2. 剩余提示向上移动（200ms，ease-in-out）
 
-### Dropdown Open
-1. Scale Y 0→100% (200ms, ease-out)
-2. Items stagger fade in (30ms apart, 50ms after container)
+### 下拉菜单打开
+1. 缩放 Y 0→100%（200ms，ease-out）
+2. 项目交错淡入（间隔 30ms，容器后 50ms）
 
-### Page Transition (Forward)
-1. Current page slides left + fades (300ms, ease-in)
-2. New page from right + fades in (400ms, ease-out, 100ms delay)
-3. Shared elements morph (400ms, ease-in-out)
+### 页面过渡（前进）
+1. 当前页面向左滑动 + 淡出（300ms，ease-in）
+2. 新页面从右侧 + 淡入（400ms，ease-out，延迟 100ms）
+3. 共享元素变形（400ms，ease-in-out）

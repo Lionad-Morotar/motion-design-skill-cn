@@ -1,67 +1,67 @@
-# Quality Checklist
+# 质量检查清单
 
-## Visual Quality
-- [ ] Elements >40px for motion, >100px for detail
-- [ ] Readable at full speed without slow-motion
-- [ ] Clear primary, secondary, ambient layers
-- [ ] Counter-motion for balance where needed
-- [ ] Natural arcs (unless intentionally mechanical)
-- [ ] 1/3 rule (distance): no unbroken motion >1/3 container
-- [ ] 1/3 rule (density): max 1/3 elements active simultaneously
+## 视觉质量
+- [ ] 运动元素 >40px，细节元素 >100px
+- [ ] 全速播放时仍可辨识，无需慢动作
+- [ ] 清晰的主层、次层、环境层
+- [ ] 需要时使用反向运动来平衡
+- [ ] 自然的弧线运动（除非刻意追求机械感）
+- [ ] 1/3 规则（距离）：无连续运动超过容器的 1/3
+- [ ] 1/3 规则（密度）：同时活跃的元素不超过 1/3
 
-## Technical Quality
-- [ ] No linear easing on spatial movement
-- [ ] Duration matches element type table
-- [ ] Ease-out entrances, ease-in exits
-- [ ] Duration proportional to distance
-- [ ] Entrance duration >= exit duration
-- [ ] Not opacity-only for important state changes
-- [ ] Stagger total <500ms
-- [ ] Follow-through: child elements offset 50-150ms
+## 技术质量
+- [ ] 空间运动不使用线性缓动
+- [ ] 持续时间符合元素类型表
+- [ ] 入场使用 ease-out，出场使用 ease-in
+- [ ] 持续时间与距离成正比
+- [ ] 入场持续时间 >= 出场持续时间
+- [ ] 重要状态变化不使用仅透明度变化
+- [ ] 错开总时长 <500ms
+- [ ] 跟随：子元素偏移 50-150ms
 
-## Emotional Quality
-- [ ] Target emotion identified before properties
-- [ ] Personality archetype matches brand
-- [ ] Setup → action → resolution structure
-- [ ] Intensity matches interaction importance
-- [ ] Consistent: same interaction = same motion
-- [ ] Appropriate on 100th viewing
+## 情感质量
+- [ ] 在确定属性前先明确目标情感
+- [ ] 个性原型与品牌匹配
+- [ ] 预备 → 动作 → 收尾结构
+- [ ] 强度与交互重要性匹配
+- [ ] 一致性：相同交互 = 相同运动
+- [ ] 第 100 次观看时依然合适
 
-## Performance Quality
-- [ ] Primary motion uses transform + opacity
-- [ ] <20 animated elements per viewport
-- [ ] No layout-triggering properties animated
-- [ ] Elements staggered, not simultaneous
-- [ ] Maintains 60fps (30fps acceptable for ambient)
+## 性能质量
+- [ ] 主运动使用 transform + opacity
+- [ ] 每视口动画元素 <20 个
+- [ ] 不触发布局属性的动画
+- [ ] 元素错开，而非同时运动
+- [ ] 保持 60fps（环境动画 30fps 可接受）
 
-## Accessibility Quality
-- [ ] prefers-reduced-motion alternative provided
-- [ ] No vestibular triggers without alternative
-- [ ] Same interaction = same animation
-- [ ] Critical info not motion-only
-- [ ] Animations >5s are pausable
+## 无障碍质量
+- [ ] 提供 prefers-reduced-motion 替代方案
+- [ ] 无前庭触发器，除非提供替代方案
+- [ ] 相同交互 = 相同动画
+- [ ] 关键信息不依赖动画
+- [ ] 超过 5s 的动画可暂停
 
-## Severity Tiers
+## 严重等级
 
-### CRITICAL
-- Linear easing on spatial movement
-- Opacity-only for important states
-- Exceeds 1/3 screen rule
-- Missing primary layer
-- Stagger >500ms
-- Layout property animation causing jank
+### 严重（CRITICAL）
+- 空间运动使用线性缓动
+- 重要状态仅使用透明度变化
+- 超过 1/3 屏幕规则
+- 缺少主层
+- 错开时间 >500ms
+- 触发布局属性动画导致卡顿
 
-### HIGH
-- Missing secondary layer
-- Duration mismatch with element type
-- Wrong directional easing
-- Inconsistent personality
-- No follow-through
-- Missing reduced-motion alternative
+### 高（HIGH）
+- 缺少次层
+- 持续时间与元素类型不匹配
+- 方向性缓动错误
+- 个性不一致
+- 无跟随效果
+- 缺少减少动画替代方案
 
-### MEDIUM
-- Missing ambient layer
-- No anticipation phase
-- Overshoot mismatch
-- Could use better arcs
-- Missing counter-motion
+### 中（MEDIUM）
+- 缺少环境层
+- 无预备阶段
+- 过冲不匹配
+- 可使用更好的弧线
+- 缺少反向运动

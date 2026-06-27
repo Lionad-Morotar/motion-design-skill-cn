@@ -1,53 +1,53 @@
-# Core Philosophy
+# 核心哲学
 
-## Three Pillars
+## 三大支柱
 
-### Pillar 1: Emotional Intent
-Define target emotion before choosing any property.
+### 支柱 1：情感意图
+在选择任何属性之前，先定义目标情感。
 
-| Emotion | Character | Timing | Easing |
+| 情感 | 特征 | 时长 | 缓动 |
 |---------|----------|--------|--------|
-| Trust | Smooth, predictable | 300-400ms | Gentle curves |
-| Delight | Bouncy, surprising | 200-300ms | Overshoot |
-| Urgency | Sharp, direct | 100-200ms | Snappy ease-out |
-| Calm | Slow, flowing | 500-1000ms | Sine curves |
-| Surprise | Sudden, explosive | 150-300ms | Exponential |
-| Confidence | Direct, decisive | 200-400ms | Strong ease-out |
+| 信任 | 平滑、可预测 | 300-400ms | 柔和曲线 |
+| 愉悦 | 弹跳、惊喜 | 200-300ms | 过冲 |
+| 紧迫 | 锐利、直接 | 100-200ms | 干脆的 ease-out |
+| 平静 | 缓慢、流动 | 500-1000ms | 正弦曲线 |
+| 惊喜 | 突然、爆发 | 150-300ms | 指数型 |
+| 自信 | 直接、果断 | 200-400ms | 强 ease-out |
 
-### Pillar 2: Visual Narrative
+### 支柱 2：视觉叙事
 
-| Phase | Duration Share | Purpose |
+| 阶段 | 时长占比 | 目的 |
 |-------|--------------|---------|
-| Setup | 20-30% | Establish context, prepare viewer |
-| Action | 30-40% | Primary motion, hero moment |
-| Resolution | 30-40% | Settle, breathe, confirm |
+| 铺垫 | 20-30% | 建立上下文，引导观众 |
+| 动作 | 30-40% | 主要运动，高光时刻 |
+| 收尾 | 30-40% | 沉淀、呼吸、确认 |
 
-Even a 200ms tooltip fade has implicit setup→action→resolution.
+即使是一个 200ms 的提示框淡入淡出，也隐含着铺垫→动作→收尾。
 
-### Pillar 3: Motion Craft
-- Easing curves match emotional intent
-- Duration proportional to element size and distance
-- Arcs for organic, straight for mechanical
-- Secondary motion (shadows, related elements)
-- Nothing starts and stops all at once
+### 支柱 3：运动工艺
+- 缓动曲线匹配情感意图
+- 时长与元素大小和距离成正比
+- 有机运动用弧线，机械运动用直线
+- 次要运动（阴影、相关元素）
+- 没有任何东西同时开始和停止
 
-## Three Motion Layers
+## 三层运动
 
-| Layer | Role | Amplitude |
+| 层级 | 角色 | 幅度 |
 |-------|------|-----------|
-| Primary | Main action viewer follows | 100% |
-| Secondary | Supporting richness | 30-50% |
-| Ambient | Background life | 10-20% |
+| 主层 | 观众跟随的主要动作 | 100% |
+| 次层 | 丰富体验的辅助动作 | 30-50% |
+| 环境层 | 背景生命力 | 10-20% |
 
-- Secondary offset 50-100ms from primary, different easing
-- Ambient is continuous/slow, never demands attention
-- Primary-only animation feels flat; always add secondary + ambient
+- 次层比主层偏移 50-100ms，使用不同的缓动
+- 环境层是连续/缓慢的，从不吸引注意力
+- 只有主层的动画会显得扁平；始终添加次层 + 环境层
 
-## The 1/3 Screen Rule
-No motion travels >1/3 screen without intermediate keyframe. Break with direction changes, speed shifts, or arc adjustments.
+## 1/3 屏幕规则
+没有运动可以跨越超过 1/3 屏幕而不设置中间关键帧。通过方向变化、速度变化或弧线调整来打破。
 
-## The Attention Budget
-- One hero motion per scene moment
-- Max 2-3 elements in active motion simultaneously
-- Ambient doesn't count against budget
-- Stagger rather than synchronize
+## 注意力预算
+- 每个场景时刻只有一个高光运动
+- 同时最多 2-3 个元素处于活跃运动状态
+- 环境层不占用预算
+- 使用交错而非同步

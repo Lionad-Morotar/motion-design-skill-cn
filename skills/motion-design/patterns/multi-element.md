@@ -1,69 +1,70 @@
-# Multi-Element Patterns
+# 多元素模式
 
-## Stagger Recipes
+## 交错动画配方
 
-### List Items
-- Slide up 20px + fade (200ms, ease-out); stagger 40-60ms; total <400ms for 8 items
+### 列表项
+- 向上滑入 20px + 渐显（200ms，ease-out）；交错间隔 40-60ms；8 项总时长 <400ms
 
-| Personality | Duration | Stagger | Easing |
-|------------|---------|---------|--------|
-| Playful | 250ms | 60ms | ease-out-back |
-| Premium | 350ms | 80ms | (0.4, 0, 0.2, 1) |
-| Corporate | 200ms | 50ms | (0.2, 0, 0, 1) |
-| Energetic | 150ms | 30ms | ease-out-expo |
+| 风格 | 时长 | 交错间隔 | 缓动曲线 |
+|------|------|----------|----------|
+| 活泼 | 250ms | 60ms | ease-out-back |
+| 高端 | 350ms | 80ms | (0.4, 0, 0.2, 1) |
+| 商务 | 200ms | 50ms | (0.2, 0, 0, 1) |
+| 活力 | 150ms | 30ms | ease-out-expo |
 
-### Grid Cards
-- Scale from 95% + fade (250ms, ease-out); stagger 50-80ms reading order; +20ms per new row
-- Shadow 50ms after card. Alt patterns: center-out, column-first, random
+### 网格卡片
+- 从 95% 缩放 + 渐显（250ms，ease-out）；按阅读顺序交错 50-80ms；每新增一行 +20ms
+- 阴影在卡片后 50ms 出现。替代模式：由中心向外、按列优先、随机
 
-### Navigation Items
-- Slide from side + fade (180ms, ease-out); stagger 30-50ms; total <300ms
+### 导航项
+- 从侧边滑入 + 渐显（180ms，ease-out）；交错间隔 30-50ms；总时长 <300ms
 
-### Dashboard Widgets
+### 仪表板小部件
 ```
-0ms   — Skeletons visible
-100ms — Hero metric (250ms, ease-out)
-200ms — Widgets begin (200ms each, 60ms stagger)
-350ms — Hero complete, chart draws (300ms)
-500ms — All landed
-650ms — Ambient pulse begins
+0ms   — 骨架屏可见
+100ms — 核心指标（250ms，ease-out）
+200ms — 小部件开始（每项 200ms，交错 60ms）
+350ms — 核心指标完成，图表绘制（300ms）
+500ms — 全部就位
+650ms — 环境脉冲开始
 ```
 
-## Coordinated Sequences
+## 协调序列
 
-### Modal with Content
-0ms: backdrop dims (200ms) → 50ms: modal scales 95%→100% (300ms) → 200ms: title → 280ms: body → 350ms: buttons → 400ms: close button. Content in reading order.
+### 模态框与内容
+0ms：背景变暗（200ms）→ 50ms：模态框缩放 95%→100%（300ms）→ 200ms：标题 → 280ms：正文 → 350ms：按钮 → 400ms：关闭按钮。内容按阅读顺序出现。
 
-### Tab Switch
-0ms: indicator slides (250ms, ease-in-out) + old fades (150ms) → 100ms: new content from tab direction (200ms) → 150ms: elements stagger (40ms)
+### 标签切换
+0ms：指示器滑动（250ms，ease-in-out）+ 旧内容渐隐（150ms）→ 100ms：新内容从标签方向进入（200ms）→ 150ms：元素交错（40ms）
 
-### Accordion
-Expand: arrow rotates (150ms) + height expands (250ms) + content fades at 50ms (200ms); siblings shift (200ms). Collapse: reverse, ease-in.
+### 手风琴
+展开：箭头旋转（150ms）+ 高度展开（250ms）+ 内容在 50ms 时渐显（200ms）；同级元素位移（200ms）。收起：反向，ease-in。
 
-### Page Transition
-Current slides left+fades (300ms, ease-in) → new from right (400ms, ease-out, 100ms delay) → hero scales in → content staggers (50ms). Optional shared element morph (400ms).
+### 页面过渡
+当前页面向左滑出+渐隐（300ms，ease-in）→ 新页面从右侧进入（400ms，ease-out，延迟 100ms）→ 主视觉缩放进入 → 内容交错（50ms）。可选共享元素变形（400ms）。
 
-### Drag and Drop
-Drag: lift (scale 1.03, 150ms); others shift (200ms). Drop: settle (scale 1.0, 200ms); gaps close.
+### 拖拽
+拖拽：抬起（缩放 1.03，150ms）；其他元素位移（200ms）。放置：落定（缩放 1.0，200ms）；间隙闭合。
 
-## Choreography Rules
+## 编排规则
 
-### Timing Overlap
-0%=methodical | 25%=brisk (standard) | 50%=fluid | 75%=rapid (energetic)
+### 时间重叠
+0%=有条不紊 | 25%=轻快（标准） | 50%=流畅 | 75%=急速（活力）
 
-### Group Rules
-- Same easing family; different durations/delays fine
-- Exception: secondary/ambient can differ
+### 分组规则
+- 同一缓动曲线族；不同时长/延迟均可
+- 例外：次要/环境元素可以不同
 
-### Shared Origin
-Motion from trigger point; closer=first; farther=more delay
+### 共享原点
+运动从触发点开始；越近越先；越远越延迟
 
-### Counter-Motion
+### 反向运动
 
-| Hero Does | Counter-Motion |
-|-----------|---------------|
-| Slides right | Background left (20-30%) |
-| Scales up | Shadow spreads |
-| Lifts up | Shadow drops+softens |
-| Rotates CW | Ambient CCW |
-| Expands | Siblings compress |
+| 主元素动作 | 反向运动 |
+|-----------|----------|
+| 向右滑动 | 背景向左（20-30%） |
+| 放大 | 阴影扩散 |
+| 向上抬起 | 阴影下沉+柔化 |
+| 顺时针旋转 | 环境逆时针旋转 |
+| 展开 | 同级元素压缩 |
+```

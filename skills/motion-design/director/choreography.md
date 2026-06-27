@@ -1,93 +1,93 @@
-# Choreography
+# 编排（Choreography）
 
-## Coordinated Entry Rules
+## 协调入场规则
 
-### 1. Lead with the Hero
-- Hero gets largest displacement and most attention-grabbing easing
-- Supporting elements are subtler in every dimension
+### 1. 主角先行（Lead with the Hero）
+- 主角（Hero）获得最大的位移量和最引人注目的缓动效果
+- 辅助元素在每一维度上都更加克制
 
-### 2. Spatial Origin Consistency
-All elements enter from same direction or shared origin. Mixed directions = chaos.
+### 2. 空间起点一致性（Spatial Origin Consistency）
+所有元素从同一方向或共享起点进入。方向混杂 = 混乱。
 
-### 3. Counter-Motion
+### 3. 反向运动（Counter-Motion）
 
-| Hero Motion | Counter-Motion | Speed Ratio |
-|-------------|---------------|-------------|
-| Enters left | Background shifts right | 20-30% |
-| Scales up | Shadow scales down | 10-20% |
-| Rotates CW | Ambient drifts CCW | 15-25% |
-| Lifts (Y up) | Shadow spreads + softens | 20-30% |
+| 主角运动 | 反向运动 | 速度比 |
+|---------|---------|--------|
+| 从左进入 | 背景向右偏移 | 20-30% |
+| 放大 | 阴影缩小 | 10-20% |
+| 顺时针旋转 | 环境元素逆时针漂移 | 15-25% |
+| 上升（Y 轴向上） | 阴影扩散 + 柔化 | 20-30% |
 
-## Sequence Structure
+## 序列结构（Sequence Structure）
 
-| Phase | Duration Share | What Happens |
-|-------|--------------|-------------|
-| Setup | 20-30% | Elements enter, scene establishes |
-| Action | 30-40% | Primary motion, hero moment |
-| Resolution | 30-40% | Settle, secondary reactions, breathing |
+| 阶段 | 时长占比 | 发生内容 |
+|-----|---------|---------|
+| 准备（Setup） | 20-30% | 元素入场，场景建立 |
+| 动作（Action） | 30-40% | 主要运动，主角时刻 |
+| 收尾（Resolution） | 30-40% | 落定，次级反应，呼吸感 |
 
-Leave 100-200ms stillness after resolution before new motion.
+收尾后留出 100-200ms 的静止时间，再开始新的运动。
 
-## The 1/3 Rules
+## 1/3 法则（The 1/3 Rules）
 
-**Distance**: No motion travels >1/3 screen without intermediate keyframe. Break with direction changes, speed variations, or arc adjustments.
+**距离**：任何运动跨越超过屏幕 1/3 时，必须有中间关键帧。通过方向变化、速度变化或弧线调整来打破长距离。
 
-**Elements**: With 3+ animated elements, max 1/3 active simultaneously. Stagger so element 1 settles as element 3 starts.
+**元素**：3 个以上动画元素时，最多 1/3 同时活跃。采用交错（stagger）策略，让元素 1 落定时元素 3 才开始。
 
-## Stagger Patterns
+## 交错模式（Stagger Patterns）
 
-| Pattern | Description | Best For |
-|---------|------------|----------|
-| Sequential | Reading order | Lists, grids |
-| Center-out | Radiating from center | Hero content, ripples |
-| Random | Varied timing | Organic, particle-like |
-| Wave | Sine-based | Data bars, continuous |
-| Reverse | Bottom-to-top | Exits, backward nav |
+| 模式 | 描述 | 适用场景 |
+|-----|------|---------|
+| 顺序（Sequential） | 按阅读顺序 | 列表、网格 |
+| 中心向外（Center-out） | 从中心辐射 | 主角内容、涟漪效果 |
+| 随机（Random） | 变化的时间 | 有机、粒子类效果 |
+| 波浪（Wave） | 基于正弦波 | 数据条、连续元素 |
+| 反向（Reverse） | 从下到上 | 退场、后退导航 |
 
-- All staggered elements use same easing family
-- Vary only start time, not curve
-- Optional: last element gets slight overshoot (punctuation)
+- 所有交错元素使用同一缓动家族（easing family）
+- 只变化起始时间，不变化曲线
+- 可选：最后一个元素带轻微过冲（overshoot），作为标点
 
-## Shared Motion Events
+## 共享运动事件（Shared Motion Events）
 
-When multiple elements react to one trigger:
-- All start within 50ms of each other
-- Can arrive at different times (staggered landing)
-- Same easing family; motion originates from trigger point
+多个元素响应同一触发器时：
+- 所有元素在 50ms 内启动
+- 可以不同时间到达（交错着陆）
+- 同一缓动家族；运动从触发点向外辐射
 
-## Attention Direction
+## 注意力引导（Attention Direction）
 
-| Technique | Implementation |
-|-----------|---------------|
-| Leading motion | Animate target before context |
-| Following motion | Settle on focal point |
-| Ambient motion | Subtle continuous in periphery |
-| Pointing motion | Directional toward CTA |
+| 技法 | 实现方式 |
+|-----|---------|
+| 引导运动（Leading motion） | 先动画目标，再动画上下文 |
+| 跟随运动（Following motion） | 在焦点处落定 |
+| 环境运动（Ambient motion） | 边缘区域持续微妙的运动 |
+| 指向运动（Pointing motion） | 朝向行动号召（CTA）的方向性运动 |
 
-### Depth Through Speed
+### 速度营造深度（Depth Through Speed）
 
-| Layer | Displacement | Speed |
-|-------|-------------|-------|
-| Foreground | 1.0x | Fastest |
-| Midground | 0.5x | Medium |
-| Background | 0.2x | Slowest |
+| 层级 | 位移量 | 速度 |
+|-----|--------|------|
+| 前景（Foreground） | 1.0x | 最快 |
+| 中景（Midground） | 0.5x | 中等 |
+| 背景（Background） | 0.2x | 最慢 |
 
-## Common Recipes
+## 常见配方（Common Recipes）
 
-### Dashboard Load
-1. Skeletons fade in (100ms)
-2. Hero metric (250ms, ease-out, 100ms delay)
-3. Supporting cards stagger (50ms between, 200ms each)
-4. Chart data draws in (300ms, starts with cards)
-5. Ambient pulse on primary metric
+### 仪表板加载（Dashboard Load）
+1. 骨架屏淡入（100ms）
+2. 主角指标（250ms，ease-out，延迟 100ms）
+3. 辅助卡片交错（间隔 50ms，每张 200ms）
+4. 图表数据绘制（300ms，与卡片同时开始）
+5. 主角指标上的环境脉冲
 
-### Modal Open
-1. Background dims (200ms)
-2. Modal scales 95%→100% + fades (300ms, 50ms delay)
-3. Content fades in (200ms, 100ms after modal)
-4. Close button last (150ms)
+### 模态框打开（Modal Open）
+1. 背景变暗（200ms）
+2. 模态框缩放 95%→100% + 淡入（300ms，延迟 50ms）
+3. 内容淡入（200ms，模态框后 100ms）
+4. 关闭按钮最后（150ms）
 
-### List Update (item added)
-1. Existing items shift down (200ms, ease-in-out)
-2. New item fades+slides from top (250ms, ease-out, 50ms delay)
-3. Subtle scale overshoot on land (3-5%)
+### 列表更新（添加项目）
+1. 现有项目向下位移（200ms，ease-in-out）
+2. 新项目从顶部淡入+滑入（250ms，ease-out，延迟 50ms）
+3. 着陆时轻微缩放过冲（3-5%）

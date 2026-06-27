@@ -1,71 +1,71 @@
-# Emotion-to-Motion Mapping
+# 情绪到运动映射
 
-## Core Table
+## 核心表格
 
-| Emotion | Character | Path | Easing | Duration |
+| 情绪 | 特征 | 路径 | 缓动 | 时长 |
 |---------|----------|------|--------|----------|
-| Joy/Delight | Bouncy, arcs, overshoot | Curved, upward | ease-out-back | 200-400ms |
-| Calm/Serenity | Smooth, flowing | Gentle curves | sine ease-in-out | 500-1000ms |
-| Urgency/Alert | Sharp, fast, direct | Straight lines | ease-out | 100-200ms |
-| Sadness/Weight | Slow, downward | Drooping curves | cubic ease-in-out | 600-1200ms |
-| Surprise/Impact | Sudden, expanding | Radial outward | ease-out-expo | 150-300ms |
-| Elegance/Grace | Slow, controlled | Long smooth arcs | (0.4, 0, 0.2, 1) | 400-700ms |
-| Playfulness | Bouncy, irregular | Arcs, squiggly | ease-out-back | 200-350ms |
-| Confidence | Direct, decisive | Straight, horizontal | ease-out | 200-400ms |
-| Curiosity | Exploratory, varied | Mixed, circular | varied | 300-500ms |
-| Tenderness | Soft, gentle | Very subtle curves | soft ease-in-out | 600-1000ms |
+| 快乐/愉悦 | 弹跳、弧线、过冲 | 弯曲、向上 | ease-out-back | 200-400ms |
+| 平静/宁静 | 平滑、流畅 | 柔和曲线 | sine ease-in-out | 500-1000ms |
+| 紧迫/警示 | 锐利、快速、直接 | 直线 | ease-out | 100-200ms |
+| 悲伤/沉重 | 缓慢、向下 | 下垂曲线 | cubic ease-in-out | 600-1200ms |
+| 惊讶/冲击 | 突然、扩张 | 径向向外 | ease-out-expo | 150-300ms |
+| 优雅/优美 | 缓慢、受控 | 长而平滑的弧线 | (0.4, 0, 0.2, 1) | 400-700ms |
+| 俏皮 | 弹跳、不规则 | 弧线、蜿蜒 | ease-out-back | 200-350ms |
+| 自信 | 直接、果断 | 直线、水平 | ease-out | 200-400ms |
+| 好奇 | 探索、多变 | 混合、圆形 | 多样 | 300-500ms |
+| 温柔 | 柔和、温和 | 非常微妙的曲线 | soft ease-in-out | 600-1000ms |
 
-## Path as Emotional Language
+## 路径作为情绪语言
 
-| Path Type | Connotation |
+| 路径类型 | 含义 |
 |-----------|------------|
-| Angular/sharp | Tense, urgent, mechanical |
-| Curved/smooth | Relaxed, friendly, organic |
-| Spiral | Playful, whimsical |
-| Straight diagonal | Dynamic, purposeful |
-| Vertical up | Growth, achievement |
-| Vertical down | Settling, gravity |
-| Horizontal | Journey, progress |
-| Radial outward | Explosion, release |
-| Radial inward | Focus, convergence |
+| 棱角/锐利 | 紧张、紧迫、机械 |
+| 弯曲/平滑 | 放松、友好、有机 |
+| 螺旋 | 俏皮、异想天开 |
+| 直线对角线 | 动态、有目的 |
+| 垂直向上 | 成长、成就 |
+| 垂直向下 | 沉降、重力 |
+| 水平 | 旅程、进展 |
+| 径向向外 | 爆炸、释放 |
+| 径向向内 | 聚焦、汇聚 |
 
-## Emotional Intensity
+## 情绪强度
 
-| Intensity | Characteristics | When |
+| 强度 | 特征 | 适用场景 |
 |-----------|----------------|------|
-| Low | Subtle opacity, tiny shifts | Ambient, routine |
-| Medium | Visible but not demanding | Most UI interactions |
-| High | Demands attention, large displacement | Errors, celebrations, onboarding |
+| 低 | 微妙的不透明度、微小位移 | 环境、日常 |
+| 中 | 可见但不强求 | 大多数 UI 交互 |
+| 高 | 需要关注、大幅位移 | 错误、庆祝、引导 |
 
-## Color Psychology
+## 色彩心理学
 
-| Color | Emotion | Animation Pairing |
+| 颜色 | 情绪 | 动画搭配 |
 |-------|---------|------------------|
-| Blue | Trust, calm | Smooth, medium transitions |
-| Green | Success, growth | Upward, expansion, gentle overshoot |
-| Red | Alert, urgency | Sharp, fast, horizontal shakes |
-| Orange | Energy, warmth | Bouncy, diagonal paths |
-| Purple | Premium, mystery | Slow reveals, elegant easing |
-| Yellow | Optimism, caution | Quick pulses |
-| Teal | Modern, clarity | Clean, snappy transitions |
+| 蓝色 | 信任、平静 | 平滑、中等过渡 |
+| 绿色 | 成功、成长 | 向上、扩张、柔和过冲 |
+| 红色 | 警示、紧迫 | 锐利、快速、水平抖动 |
+| 橙色 | 能量、温暖 | 弹跳、对角线路径 |
+| 紫色 | 高端、神秘 | 缓慢揭示、优雅缓动 |
+| 黄色 | 乐观、谨慎 | 快速脉冲 |
+| 青色 | 现代、清晰 | 干净、利落的过渡 |
 
-### Color Transition Rules
-- Success: transition TO green (don't start with it)
-- Error: flash red then settle (don't sustain)
-- Warning: pulse yellow/amber for urgency
-- Neutral: use opacity rather than color change
+### 颜色过渡规则
+- 成功：过渡到绿色（不要从绿色开始）
+- 错误：闪红然后稳定（不要持续红色）
+- 警告：黄色/琥珀色脉冲表示紧迫
+- 中性：使用不透明度而非颜色变化
 
-## Context-Based Emotion Defaults
+## 基于上下文的情绪默认值
 
-| Context | Default Emotion |
+| 上下文 | 默认情绪 |
 |---------|----------------|
-| Form success | Joy + Confidence |
-| Validation error | Mild urgency |
-| Page load | Calm + Confidence |
-| Navigation | Confidence |
-| Notification | Mild surprise |
-| Loading | Calm |
-| Onboarding | Curiosity + Delight |
-| Dashboard | Calm + Confidence |
-| Purchase complete | Joy + Confidence |
-| Delete/remove | Calm (respectful departure) |
+| 表单成功 | 快乐 + 自信 |
+| 验证错误 | 轻微紧迫 |
+| 页面加载 | 平静 + 自信 |
+| 导航 | 自信 |
+| 通知 | 轻微惊讶 |
+| 加载中 | 平静 |
+| 引导 | 好奇 + 愉悦 |
+| 仪表盘 | 平静 + 自信 |
+| 购买完成 | 快乐 + 自信 |
+| 删除/移除 | 平静（尊重的离开） |

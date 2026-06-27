@@ -1,102 +1,102 @@
-# Disney's 12 Principles — UI Adapted
+# 迪士尼 12 原则 —— UI 适配版
 
-## 1. Squash and Stretch
+## 1. 挤压与拉伸 (Squash and Stretch)
 
-- Squash: scale ~[1.2, 0.8]; Stretch: ~[0.85, 1.15]
-- Impact: 2-4 frames (30-65ms); Recovery: 4-8 frames (65-130ms)
-- Preserve volume: width +20% → height decreases proportionally
-- Skip for premium/luxury brands
+- 挤压: scale ~[1.2, 0.8]; 拉伸: ~[0.85, 1.15]
+- 冲击: 2-4 帧 (30-65ms); 恢复: 4-8 帧 (65-130ms)
+- 保持体积: 宽度 +20% → 高度按比例减小
+- 高端品牌/奢侈品品牌可跳过
 
-## 2. Anticipation
+## 2. 预备动作 (Anticipation)
 
-- Small motion opposite to main direction before action
-- Duration: 100-200ms, magnitude: 10-20% of main action
-- Button: scale down 3% before expanding; Card: shift 5-10px away first
-- Skip for micro-feedback (<150ms)
+- 主动作前，先向反方向做微小运动
+- 时长: 100-200ms，幅度: 主动作的 10-20%
+- 按钮: 先缩小 3% 再放大; 卡片: 先反向偏移 5-10px
+- 微反馈 (<150ms) 可跳过
 
-## 3. Staging
+## 3. 布局/呈现 (Staging)
 
-- Dim non-hero elements to 40-60% opacity; optional 2-4px blur
-- Hero enters 100-200ms after supporting elements
-- One primary action per timing beat
+- 非主角元素降至 40-60% 不透明度; 可选 2-4px 模糊
+- 主角比辅助元素晚进入 100-200ms
+- 每个时间节拍只有一个主动作
 
-## 4. Straight Ahead vs. Pose to Pose
+## 4. 逐帧绘制 vs. 关键帧 pose (Straight Ahead vs. Pose to Pose)
 
-| Approach | Feel | Best For |
+| 方式 | 感觉 | 适用场景 |
 |----------|------|----------|
-| Straight Ahead | Fluid, spontaneous | Particles, ambient, generative art |
-| Pose to Pose | Planned, controlled | UI transitions, state changes |
+| 逐帧绘制 | 流畅、自然 | 粒子、环境氛围、生成艺术 |
+| 关键帧 pose | 计划性、可控 | UI 转场、状态变化 |
 
-## 5. Follow Through and Overlapping Action
+## 5. 跟随动作与重叠动作 (Follow Through and Overlapping Action)
 
-- Child delay: 50-150ms behind parent
-- Trailing elements: offset stop times by 100-200ms
-- Use spring easing for trailing parts (lower stiffness = more trailing)
+- 子元素延迟: 比父元素晚 50-150ms
+- 尾随元素: 停止时间错开 100-200ms
+- 尾随部分使用弹簧缓动 (刚度越低 = 尾随越明显)
 
-## 6. Slow In and Slow Out
+## 6. 慢入慢出 (Slow In and Slow Out)
 
-| Context | Easing | Why |
+| 场景 | 缓动 | 原因 |
 |---------|--------|-----|
-| Entrance | ease-out | Arrives smoothly |
-| Exit | ease-in | Departs quickly |
-| On-screen | ease-in-out | Smooth journey |
-| Ambient loop | sine ease-in-out | Seamless |
+| 入场 | ease-out | 平滑到达 |
+| 退场 | ease-in | 快速离开 |
+| 在屏状态 | ease-in-out | 平滑过渡 |
+| 环境循环 | sine ease-in-out | 无缝衔接 |
 
-**NEVER** linear for spatial movement. Linear only for: rotation, progress bars, timers.
+**禁止** 空间运动使用线性。线性仅用于: 旋转、进度条、计时器。
 
-## 7. Arcs
+## 7. 弧线 (Arcs)
 
-- Add 10-20px perpendicular offset at path midpoint
-- Subtle (5px) for corporate, pronounced (20px+) for playful
-- Mechanical UIs can use straight paths intentionally
+- 路径中点处增加 10-20px 垂直偏移
+- 企业风格用微妙 (5px)，活泼风格用明显 (20px+)
+- 机械感 UI 可故意使用直线路径
 
-## 8. Secondary Action
+## 8. 次要动作 (Secondary Action)
 
-- Amplitude: 30-50% of primary; timing: 50-100ms after primary
-- Different easing than primary
-- Examples: card enters → shadow grows; button presses → ripple expands
+- 幅度: 主动作的 30-50%; 时机: 主动作后 50-100ms
+- 使用与主动作不同的缓动
+- 示例: 卡片入场 → 阴影增长; 按钮按下 → 波纹扩散
 
-## 9. Timing
+## 9. 节奏 (Timing)
 
-| Weight/Mood | Duration |
+| 重量/情绪 | 时长 |
 |-------------|----------|
-| Heavy (modals, pages) | 400-800ms |
-| Light (tooltips, toggles) | 100-250ms |
-| Sad/serious | 600ms+ |
-| Happy/light | 200-400ms |
-| Urgent | 100-200ms |
+| 重 (模态框、页面) | 400-800ms |
+| 轻 (提示框、开关) | 100-250ms |
+| 悲伤/严肃 | 600ms+ |
+| 快乐/轻快 | 200-400ms |
+| 紧急 | 100-200ms |
 
-Enter-exit asymmetry: entrances 30-50% longer than exits.
+入场-退场不对称: 入场比退场长 30-50%。
 
-## 10. Exaggeration
+## 10. 夸张 (Exaggeration)
 
-| Personality | Exaggeration |
+| 个性 | 夸张程度 |
 |-------------|-------------|
-| Playful | 15-25% |
-| Energetic | 20-30% |
-| Corporate | 0-5% |
-| Premium | 0% |
+| 活泼 | 15-25% |
+| 活力 | 20-30% |
+| 企业 | 0-5% |
+| 高端 | 0% |
 
-- Scale overshoot: 10-30% beyond target; rotation: ±5-15°
+- 缩放过冲: 超出目标 10-30%; 旋转: ±5-15°
 
-## 11. Solid Drawing
+## 11. 立体绘制 (Solid Drawing)
 
-- Maintain consistent proportions across keyframes
-- Use scale + rotation together for depth
-- Shadow behavior matches implied light source
+- 关键帧之间保持比例一致
+- 缩放 + 旋转组合使用以营造深度感
+- 阴影行为符合隐含光源方向
 
-## 12. Appeal
+## 12. 吸引力 (Appeal)
 
-- Smooth curves over sharp angles; satisfying timing
-- Personality consistency across all elements
-- Appeal killers: jerky motion, inconsistent timing, abrupt stops, uniform animation
+- 流畅曲线优于尖锐角度; 令人满足的节奏
+- 所有元素个性一致
+- 吸引力杀手: 卡顿运动、不一致节奏、突兀停止、 uniform animation
 
-## Combining Principles
+## 组合原则
 
-| Recipe | Principles Used |
+| 配方 | 使用的原则 |
 |--------|----------------|
-| Button press | Anticipation + Squash/Stretch + Follow-Through + Secondary + Timing |
-| Card entrance | Anticipation + Arcs + Slow In/Out + Follow-Through + Staging |
-| Success celebration | Exaggeration + Secondary + Timing + Squash/Stretch + Appeal |
-| Error shake | Timing + Slow In/Out + Staging (no exaggeration) |
-| Loading spinner | Timing + Slow In/Out + Appeal |
+| 按钮按下 | 预备动作 + 挤压/拉伸 + 跟随动作 + 次要动作 + 节奏 |
+| 卡片入场 | 预备动作 + 弧线 + 慢入慢出 + 跟随动作 + 布局 |
+| 成功庆祝 | 夸张 + 次要动作 + 节奏 + 挤压/拉伸 + 吸引力 |
+| 错误抖动 | 节奏 + 慢入慢出 + 布局 (无夸张) |
+| 加载转圈 | 节奏 + 慢入慢出 + 吸引力 |

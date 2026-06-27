@@ -1,91 +1,93 @@
-# Decision Framework
+# 决策框架
 
-## The First Questions
+## 首要问题
 
-### 1. Purpose?
+### 1. 目的？
 
-| Purpose | Approach | Priority |
+| 目的 | 方法 | 优先级 |
 |---------|----------|----------|
-| Draw attention | Scale, color, pulse | Responsiveness |
-| Guide sequence | Stagger, directional flow | Clarity |
-| Provide feedback | Immediate response | Speed |
-| Create atmosphere | Subtle, continuous | Subtlety |
-| Explain relationship | Position, connection | Legibility |
-| Celebrate/reward | Overshoot, particles | Delight |
+| 吸引注意力 | 缩放、颜色、脉冲 | 响应性 |
+| 引导顺序 | 交错、方向性流动 | 清晰度 |
+| 提供反馈 | 即时响应 | 速度 |
+| 营造氛围 | 微妙、持续 | 细腻度 |
+| 解释关系 | 位置、连接 | 可读性 |
+| 庆祝/奖励 | 过冲、粒子 | 愉悦感 |
 
-### 2. Audience?
-- Stressed → calm motion; Browsing → richer motion
-- Task-focused → fast, minimal; Exploring → can be dramatic
-- Seen 100x/day → fast, subtle; Seen once → can be dramatic
+### 2. 受众？
+- 压力大 → 平静的运动；浏览 → 更丰富的运动
+- 任务导向 → 快速、极简；探索 → 可以戏剧化
+- 每天看 100 次 → 快速、微妙；只看一次 → 可以戏剧化
 
-### 3. Context?
-- Busy layout → simpler motion; Empty → can be dramatic
-- Other animations active → coordinate or stagger
-- Small container → small motion
+### 3. 上下文？
+- 布局繁忙 → 更简单的运动；空旷 → 可以戏剧化
+- 其他动画活跃中 → 协调或交错
+- 容器小 → 运动幅度小
 
-## 4-Level Decision Hierarchy
+## 4 级决策层级
 
-### Level 1: Motion Category
+### 层级 1：运动类别
 
-| Category | When |
+| 类别 | 适用时机 |
 |----------|------|
-| Revealing | Content appearing |
-| Concealing | Content disappearing |
-| Transitioning | Between states/views |
-| Emphasizing | Drawing attention |
-| Responding | Reacting to interaction |
-| Ambient | Background atmosphere |
+| 揭示 | 内容出现时 |
+| 隐藏 | 内容消失时 |
+| 过渡 | 状态/视图之间 |
+| 强调 | 吸引注意力时 |
+| 响应 | 响应交互时 |
+| 环境 | 背景氛围 |
 
-### Level 2: Motion Personality
-Match to brand. See [motion-personality.md](motion-personality.md).
+### 层级 2：运动个性
 
-### Level 3: Motion Direction
+与品牌匹配。参见 [motion-personality.md](motion-personality.md)。
 
-| Direction | Communicates |
+### 层级 3：运动方向
+
+| 方向 | 传达含义 |
 |-----------|-------------|
-| Upward | Growth, aspiration |
-| Downward | Settling, completion |
-| Leftward | Regression, departure |
-| Rightward | Progression, arrival |
-| Outward (scale up) | Importance, emergence |
-| Inward (scale down) | Dismissal, removal |
-| Center-seeking | Focus, convergence |
-| Center-fleeing | Distribution, release |
+| 向上 | 成长、志向 |
+| 向下 | 安定、完成 |
+| 向左 | 倒退、离开 |
+| 向右 | 前进、到达 |
+| 向外（放大） | 重要性、出现 |
+| 向内（缩小） | 解散、移除 |
+| 向中心 | 聚焦、汇聚 |
+| 离中心 | 分散、释放 |
 
-### Level 4: Implementation Properties
-Choose animated properties. See [property-selection.md](../reference/property-selection.md).
+### 层级 4：实现属性
 
-## Decision Quick-Path
+选择动画属性。参见 [property-selection.md](../reference/property-selection.md)。
+
+## 决策快速路径
 
 ```
-1. PURPOSE → What does this motion DO?
-   ├── Feedback → short, ease-out, minimal
-   ├── Entrance → ease-out, personality-matched
-   ├── Exit → ease-in, 70% of entrance
-   ├── Emphasis → scale or color pulse
-   └── Ambient → slow, continuous, sine
+1. 目的 → 这个运动做什么？
+   ├── 反馈 → 短、ease-out、极简
+   ├── 入场 → ease-out、匹配个性
+   ├── 退场 → ease-in、入场时长的 70%
+   ├── 强调 → 缩放或颜色脉冲
+   └── 环境 → 缓慢、持续、正弦
 
-2. PERSONALITY → Match keywords
-   ├── Fun/bouncy → Playful
-   ├── Elegant/luxury → Premium
-   ├── Clean/professional → Corporate
-   └── Bold/dynamic → Energetic
+2. 个性 → 匹配关键词
+   ├── 有趣/弹跳 → 活泼
+   ├── 优雅/奢华 → 高级
+   ├── 干净/专业 → 商务
+   └── 大胆/动态 → 活力
 
-3. PROPERTIES → Minimum needed (two = sweet spot)
+3. 属性 → 最小所需（两个 = 最佳平衡点）
 
-4. TIMING → Check duration table, adjust for distance/weight
+4. 时间 → 查看时长表，根据距离/权重调整
 
-5. EASING → Entering=ease-out, Leaving=ease-in, On-screen=ease-in-out, Looping=sine
+5. 缓动 → 进入=ease-out，离开=ease-in，在屏幕上=ease-in-out，循环=正弦
 ```
 
-## Evaluation Before Delivery
+## 交付前评估
 
-| Check | Question |
+| 检查项 | 问题 |
 |-------|----------|
-| Purpose | Clear function? |
-| Personality | Matches brand/context? |
-| Repetition | Fine on 100th viewing? |
-| Attention | Respects viewer's focus? |
-| Hierarchy | Reinforces importance? |
-| Layers | Primary + secondary + ambient? |
-| Timing | Duration appropriate? |
+| 目的 | 功能清晰吗？ |
+| 个性 | 与品牌/上下文匹配吗？ |
+| 重复 | 第 100 次观看还好吗？ |
+| 注意力 | 尊重观众的焦点吗？ |
+| 层级 | 强化重要性吗？ |
+| 层次 | 主要 + 次要 + 环境？ |
+| 时间 | 时长合适吗？ |
